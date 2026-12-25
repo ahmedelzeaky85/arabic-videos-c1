@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ar-c1-day22-s01",
+   "en": "لَيْسَ التَّقَدُّمُ أَنْ نَأْخُذَ مِنَ الطَّبِيعَةِ أَكْثَرَ، بَلْ أَنْ نَأْخُذَ مَا نَحْتَاجُهُ وَنُعِيدَ البَاقِيَ.",
+   "ar": "Progress is not taking more from nature; it is taking what we need and giving the rest back. (ليس أنْ ... بل أنْ; أكثرَ; ما نحتاجه)",
+   "bytes": 59949
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ar-c1-day22-s02",
+   "en": "كُلَّمَا تَقَدَّمَتِ المَدِينَةُ اِبْتَعَدَ أَهْلُهَا عَنِ النَّهْرِ الَّذِي بُنِيَتْ عَلَيْهِ.",
+   "ar": "The more the city advances, the further its people move from the river it was built on. (كلّما ... ابتعد; الذي بُنيت عليه, passive relative)",
+   "bytes": 46125
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ar-c1-day22-s03",
+   "en": "إِذَا اِنْقَرَضَ نَوْعٌ مِنَ الحَيَوَانِ فَإِنَّنَا لَا نَخْسَرُ صُورَةً، وَإِنَّمَا نَخْسَرُ حَلَقَةً لَا نَعْرِفُ مَوْقِعَهَا فِي السِّلْسِلَةِ.",
+   "ar": "When a species dies out we do not lose a picture; we lose a link whose place in the chain we cannot know. (إذا + past; فإنّنا; لا ... وإنّما; حلقةً لا نعرف موقعَها)",
+   "bytes": 73965
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ar-c1-day22-s04",
+   "en": "كَثِيرًا مَا نُسَمِّي تَدْمِيرَ الطَّبِيعَةِ تَقَدُّمًا حَتَّى نَنْسَى أَنَّنَا نُدَمِّرُ أَسَاسَ حَيَاتِنَا.",
+   "ar": "We often call the destruction of nature progress until we forget that we are destroying the basis of our life. (كثيرًا ما; نسمّي ... تقدّمًا; حتى + subjunctive; أنّنا)",
+   "bytes": 50541
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ar-c1-day22-s05",
+   "en": "تُعَدُّ الشَّجَرَةُ الوَاحِدَةُ أَكْثَرَ نَفْعًا مِنْ لَافِتَةٍ تُكْتَبُ عَنْ حِمَايَةِ البِيئَةِ.",
+   "ar": "A single tree counts as more useful than a signboard written about protecting the environment. (تُعدّ passive; أكثرَ نفعًا with the تمييز; من لافتةٍ تُكتب, passive relative)",
+   "bytes": 53421
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ar-c1-day22-s06",
+   "en": "لَوْ حُسِبَ ثَمَنُ التَّلَوُّثِ فِي كُلِّ سِعْرٍ لَتَغَيَّرَتْ كَثِيرٌ مِنَ الحِسَابَاتِ.",
+   "ar": "If the cost of pollution were included in every price, many calculations would change. (لو + passive past with لَـ + past; في كلّ سعرٍ; كثيرٌ من الحساباتِ as subject)",
+   "bytes": 47469
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ar-c1-day22-s07",
+   "en": "الطَّبِيعَةُ لَا تَنْتَقِمُ، وَإِنَّمَا تَرُدُّ بِالقَانُونِ الَّذِي كَتَبَتْهُ قَبْلَ أَنْ نُولَدَ.",
+   "ar": "Nature does not take revenge; it answers by the law it wrote before we were born. (لا ... وإنّما; بالقانونِ الذي كتبته; قبل أنْ نُولد, passive)",
+   "bytes": 50349
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ar-c1-day22-s08",
+   "en": "مَنْ زَرَعَ فِي أَرْضٍ بِلَا مَاءٍ لَمْ يَحْصُدْ شَيْئًا، وَهَذَا مَا يَفْعَلُهُ مَنْ يَبْنِي بِلَا تَخْطِيطٍ.",
+   "ar": "Whoever sows in land without water reaps nothing, and that is what the one who builds without a plan does. (من زرع; لم يحصدْ; ما يفعله من يبني)",
+   "bytes": 61101
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ar-c1-day22-s09",
+   "en": "يَقُولُ بَعْضُهُمْ إِنَّ الأَرْضَ تَتَحَمَّلُ كُلَّ شَيْءٍ، وَهَذَا خَطَأٌ يُثْبِتُهُ كُلُّ صَيْفٍ أَشَدُّ مِنَ الَّذِي قَبْلَهُ.",
+   "ar": "Some say the earth endures anything, and that is an error each summer proves, harsher than the one before it. (إنّ + clause; خطأٌ يُثبته, passive relative; أشدُّ من الذي قبله)",
+   "bytes": 64365
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ar-c1-day22-s10",
+   "en": "الخُلَاصَةُ أَنَّ التَّقَدُّمَ لَا يُقَاسُ بِمَا نَأْخُذُهُ مِنَ الأَرْضِ، وَإِنَّمَا بِمَا نَتْرُكُهُ لِمَنْ يَأْتِي بَعْدَنَا.",
+   "ar": "The conclusion is that progress is not measured by what we take from the earth but by what we leave to those who come after us. (الخلاصة أنّ; لا يُقاس بما; وإنّما بما; لمن يأتي بعدنا)",
+   "bytes": 60909
+  }
+ ]
+}
