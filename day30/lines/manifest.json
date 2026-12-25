@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 30,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "ar-c1-day30-s01",
+   "en": "لَيْسَتِ الحِكْمَةُ مَعْرِفَةَ أَكْثَرَ، وَإِنَّمَا حُسْنَ الاِسْتِعْمَالِ لِمَا تَعْرِفُ.",
+   "ar": "Wisdom is not knowing more but making good use of what you know. (ليست ... وإنّما; حسنَ الاستعمالِ; لِما تعرفُ)",
+   "bytes": 51309
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "ar-c1-day30-s02",
+   "en": "يَكْبُرُ الإِنْسَانُ لَا بِعَدَدِ السَّنَوَاتِ الَّتِي عَاشَهَا، وَإِنَّمَا بِعَدَدِ المَرَّاتِ الَّتِي تَوَقَّفَ فِيهَا لِيَفْهَمَ.",
+   "ar": "A person grows not by the number of years he has lived but by the number of times he stopped to understand. (لا بعددِ ... وإنّما بعددِ; التي عاشها / التي توقّف فيها; لِيَفهمَ)",
+   "bytes": 69549
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "ar-c1-day30-s03",
+   "en": "إِذَا لَمْ تَتَغَيَّرْ بَعْدَ خَمْسِينَ سَنَةً فَإِنَّ الزَّمَنَ مَرَّ عَلَيْكَ وَلَمْ يَمُرَّ بِكَ.",
+   "ar": "If you have not changed after fifty years, time has passed over you without passing through you. (إذا + past; فإنّ; مرّ عليك ولم يمرّ بك)",
+   "bytes": 49965
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "ar-c1-day30-s04",
+   "en": "كَثِيرًا مَا يَأْتِي الفَهْمُ مُتَأَخِّرًا بَعْدَ أَنْ يَكُونَ الأَذَى قَدْ وَقَعَ، وَهَذَا ثَمَنُ التَّجْرِبَةِ.",
+   "ar": "Understanding often arrives late, after the harm has already fallen, and that is the price of experience. (كثيرًا ما; بعد أنْ يكونَ; قد وقعَ; ثمنُ التجربةِ)",
+   "bytes": 55149
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "ar-c1-day30-s05",
+   "en": "مَنْ سَأَلَ كَثِيرًا عَلِمَ كَثِيرًا، وَمَنْ ظَنَّ أَنَّهُ يَعْلَمُ كُلَّ شَيْءٍ لَمْ يَتَعَلَّمْ شَيْئًا.",
+   "ar": "Whoever asks much learns much, and whoever thinks he knows everything has learned nothing. (من سأل; من ظنّ أنّه; لم يتعلّمْ)",
+   "bytes": 59949
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "ar-c1-day30-s06",
+   "en": "لَوْ أَعَادَ الإِنْسَانُ حَيَاتَهُ لَأَخْطَأَ فِي مَكَانٍ آخَرَ، فَالتَّجْرِبَةُ لَا تُعَلِّمُ إِلَّا بَعْدَ فَوَاتِ الوَقْتِ.",
+   "ar": "If a person lived his life again he would err in another place, for experience teaches only after the time has gone. (لو + past with لَـ; في مكانٍ آخرَ; لا تعلّمُ إلا بعدَ فواتِ الوقتِ)",
+   "bytes": 66861
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "ar-c1-day30-s07",
+   "en": "تُعَدُّ الطُّمَأْنِينَةُ آخِرَ مَا يَصِلُ إِلَيْهِ الإِنْسَانُ، وَهِيَ لَيْسَتْ جَهْلًا بِمَا يَجْرِي، وَإِنَّمَا ثِقَةٌ فِي القُدْرَةِ عَلَى التَّعَامُلِ.",
+   "ar": "Peace of mind counts as the last thing a person reaches, and it is not ignorance of what is happening but confidence in being able to deal with it. (تُعدّ passive; آخِرَ ما يصل إليه; ليست جهلًا; وإنّما ثقةٌ في القدرةِ)",
+   "bytes": 83949
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "ar-c1-day30-s08",
+   "en": "نِعْمَ الزَّادُ لِمَنْ يَسِيرُ فِي الحَيَاةِ عَقْلٌ يَسْأَلُ وَقَلْبٌ يَحْتَمِلُ، وَبِئْسَ الزَّادُ عَقْلٌ يُجِيبُ عَنْ كُلِّ شَيْءٍ.",
+   "ar": "What good provision for the one walking through life is a mind that asks and a heart that endures; and what a bad provision is a mind that answers everything. (نعم and بئس with a definite subject; من يسير; عقلٌ يسأل)",
+   "bytes": 80301
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "ar-c1-day30-s09",
+   "en": "مَا أَشَدَّ أَنْ تَعْرِفَ الحَقِيقَةَ وَتَعْجِزَ عَنْ قَوْلِهَا، وَمَا أَهْوَنَ أَنْ تَقُولَهَا وَلَا يَسْمَعُهَا أَحَدٌ.",
+   "ar": "How hard it is to know the truth and be unable to say it, and how easy to say it with no one listening. (ما أشدّ and ما أهون, the exclamatory ما; أنْ تعرفَ ... وتعجزَ; أنْ تقولَها)",
+   "bytes": 71661
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "ar-c1-day30-s10",
+   "en": "الخُلَاصَةُ أَنَّ الحِكْمَةَ لَيْسَتْ فِي آخِرِ الطَّرِيقِ، وَإِنَّمَا فِي كُلِّ خُطْوَةٍ تَوَقَّفْتَ فِيهَا لِتَنْظُرَ إِلَى الطَّرِيقِ.",
+   "ar": "The conclusion is that wisdom is not at the end of the road but in every step where you stopped to look at the road. (الخلاصة أنّ; ليست في ... وإنّما في; خُطوةٍ توقّفتَ فيها; لِتنظرَ)",
+   "bytes": 74925
+  }
+ ]
+}

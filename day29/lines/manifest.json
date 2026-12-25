@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ar-c1-day29-s01",
+   "en": "لَيْسَ الشُّكْرُ أَنْ تَقُولَ كَلِمَةً، وَإِنَّمَا أَنْ تَرَى مَا بِيَدِكَ قَبْلَ أَنْ تَنْظُرَ إِلَى مَا بِيَدِ غَيْرِكَ.",
+   "ar": "Gratitude is not saying a word; it is seeing what is in your hand before looking at what is in another's. (ليس أنْ ... وإنّما أنْ; ما بيدك / ما بيد غيرك)",
+   "bytes": 59181
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ar-c1-day29-s02",
+   "en": "يَشْتَكِي النَّاسُ مِنْ قِلَّةِ مَا عِنْدَهُمْ وَهُمْ يَنْسَوْنَ أَنَّ كَثِيرِينَ يَتَمَنَّوْنَ نِصْفَهُ.",
+   "ar": "People complain of how little they have, forgetting that many wish for half of it. (من قلةِ ما عندهم; وهم ينسون, hāl; أنّ كثيرين يتمنّون نصفَه)",
+   "bytes": 44589
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ar-c1-day29-s03",
+   "en": "إِذَا نَظَرْتَ إِلَى مَنْ فَوْقَكَ دَائِمًا فَإِنَّكَ تَبْقَى فَقِيرًا، وَإِذَا نَظَرْتَ إِلَى مَنْ تَحْتَكَ فَإِنَّكَ تَنْسَى وَاجِبَكَ نَحْوَهُ.",
+   "ar": "If you always look at those above you, you stay poor; and if you look at those below you, you forget your duty towards them. (إذا + past twice; من فوقك / من تحتك; فإنّك; واجبَك نحوه)",
+   "bytes": 66861
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ar-c1-day29-s04",
+   "en": "كَثِيرًا مَا يَكُونُ الرِّضَا نَتِيجَةَ حِسَابٍ لَا نَتِيجَةَ شُعُورٍ، فَمَنْ حَسَبَ مَا لَدَيْهِ رَضِيَ.",
+   "ar": "Contentment is often the result of a reckoning, not of a feeling: whoever counts what he has is content. (كثيرًا ما; نتيجةَ حسابٍ; من حسبَ ما لديه رضيَ)",
+   "bytes": 59949
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ar-c1-day29-s05",
+   "en": "مَنْ لَمْ يَشْكُرِ النَّاسَ عَلَى صَغِيرٍ لَمْ يَشْكُرْهُمْ عَلَى كَبِيرٍ، فَإِنَّ الشُّكْرَ عَادَةٌ لَا حَادِثٌ.",
+   "ar": "Whoever does not thank people for a small thing will not thank them for a great one, for gratitude is a habit, not an event. (من لم يشكرِ, with the kasra; لم يشكرْهم; فإنّ; عادةٌ لا حادثٌ)",
+   "bytes": 65325
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ar-c1-day29-s06",
+   "en": "لَوْ عَدَّ النَّاسُ نِعَمَهُمْ كَمَا يَعُدُّونَ مَصَائِبَهُمْ لَتَغَيَّرَتْ نَظْرَتُهُمْ إِلَى حَيَاتِهِمْ.",
+   "ar": "If people counted their blessings the way they count their misfortunes, their view of their lives would change. (لو + past with لَـ; كما يعدّون; لتغيّرت)",
+   "bytes": 47661
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ar-c1-day29-s07",
+   "en": "تُعَدُّ القَنَاعَةُ غِنًى، وَهَذَا لَيْسَ كَلَامًا لِلْفُقَرَاءِ، وَإِنَّمَا حَقِيقَةٌ يَعْرِفُهَا مَنْ جَرَّبَ المَالَ.",
+   "ar": "Contentment counts as wealth, and that is not talk for the poor but a truth known to whoever has tried money. (تُعدّ passive; غنًى as predicate; ليس كلامًا للفقراءِ; وإنّما حقيقةٌ يعرفها)",
+   "bytes": 65709
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ar-c1-day29-s08",
+   "en": "يَنْسَى الإِنْسَانُ مَا لَدَيْهِ حِينَ يَنْظُرُ كَثِيرًا إِلَى مَا لَدَى غَيْرِهِ، وَهَذَا نِظَامٌ يَجْعَلُهُ فَقِيرًا دَائِمًا.",
+   "ar": "A person forgets what he has when he looks too much at what another has, and that is a system that keeps him poor. (ما لديه / ما لدى غيره; نظامٌ يجعله فقيرًا)",
+   "bytes": 64941
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ar-c1-day29-s09",
+   "en": "لَا يَعْنِي الرِّضَا أَنْ تَقْبَلَ الظُّلْمَ، وَإِنَّمَا أَنْ تَقْبَلَ مَا لَا تَسْتَطِيعُ تَغْيِيرَهُ وَتُغَيِّرَ مَا تَسْتَطِيعُ.",
+   "ar": "Contentment does not mean accepting injustice; it means accepting what you cannot change and changing what you can. (لا يعني أنْ; وإنّما أنْ; ما لا تستطيع تغييرَه / ما تستطيع)",
+   "bytes": 68589
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ar-c1-day29-s10",
+   "en": "الحَقِيقَةُ أَنَّ الشُّكْرَ لَا يُضِيفُ شَيْئًا إِلَى مَا عِنْدَكَ، وَإِنَّمَا يُضِيفُ إِلَيْكَ أَنْتَ.",
+   "ar": "The truth is that gratitude adds nothing to what you have; it adds to you. (الحقيقة أنّ; لا يضيف شيئًا إلى ما عندك; وإنّما يضيف إليك أنت)",
+   "bytes": 52269
+  }
+ ]
+}
