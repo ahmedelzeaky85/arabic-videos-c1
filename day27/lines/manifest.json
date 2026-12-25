@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "ar-c1-day27-s01",
+   "en": "لَيْسَ الفَشَلُ نِهَايَةً، بَلْ مَعْلُومَةً تُقَالُ لَكَ بِطَرِيقَةٍ قَاسِيَةٍ.",
+   "ar": "Failure is not an ending; it is a piece of information delivered to you harshly. (ليس ... بل; معلومةً تُقال, passive relative; بطريقةٍ قاسيةٍ)",
+   "bytes": 48621
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "ar-c1-day27-s02",
+   "en": "مَنْ لَمْ يَفْشَلْ قَطُّ لَمْ يَتَعَلَّمْ قَطُّ، لِأَنَّهُ لَمْ يُحَاوِلْ مَا يَخْرُجُ عَنْ حُدُودِ مَعْرِفَتِهِ.",
+   "ar": "Whoever has never failed has never learned, because he has not attempted what lies beyond the limits of what he knows. (لم يفشلْ قطّ; لم يتعلّمْ قطّ; لأنه; ما يخرج عن)",
+   "bytes": 60909
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "ar-c1-day27-s03",
+   "en": "إِذَا فَشِلْتَ مَرَّةً فَاسْأَلْ: مَا الَّذِي كَانَ بِيَدِي وَلَمْ أَفْعَلْهُ؟ وَلَا تَسْأَلْ: مَنْ أَلْقَى اللَّوْمَ عَلَيْهِ؟",
+   "ar": "If you fail once, ask: what was in my hands that I did not do? And do not ask: on whom is the blame to be laid? (إذا + past; فاسألْ; ما الذي كان بيدي; أَلقى اللومَ عليه, passive sense)",
+   "bytes": 62829
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "ar-c1-day27-s04",
+   "en": "كَثِيرًا مَا يَكُونُ الفَشَلُ نَتِيجَةَ خُطَّةٍ سَيِّئَةٍ لَا نَتِيجَةَ قِلَّةِ قُدْرَةٍ، وَنَحْنُ نَلُومُ القُدْرَةَ.",
+   "ar": "Failure is often the result of a bad plan rather than of too little ability, and we blame the ability. (كثيرًا ما; نتيجةَ خطةٍ; لا نتيجةَ قلةِ; ونحن نلوم, hāl)",
+   "bytes": 63981
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "ar-c1-day27-s05",
+   "en": "يَخْشَى النَّاسُ الفَشَلَ أَكْثَرَ مِمَّا يَخْشَوْنَ الخَسَارَةَ، مَعَ أَنَّ الخَسَارَةَ أَثْقَلُ.",
+   "ar": "People dread failure more than they dread loss, although loss is heavier. (أكثر مما; مع أنّ = although; أثقلُ)",
+   "bytes": 52461
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "ar-c1-day27-s06",
+   "en": "لَوْ كَتَبَ كُلُّ إِنْسَانٍ مَا تَعَلَّمَهُ مِنْ فَشَلِهِ لَصَارَ عِنْدَنَا مِنَ الكُتُبِ مَا يُغْنِي عَنْ كَثِيرٍ مِنَ النَّصَائِحِ.",
+   "ar": "If every person wrote down what his failure taught him, we would have books enough to replace much advice. (لو + past with لَـ; ما تعلّمه من فشله; لصار; ما يُغني عن)",
+   "bytes": 61869
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "ar-c1-day27-s07",
+   "en": "بَيْنَمَا يَنْظُرُ النَّاجِحُ إِلَى مَا بَقِيَ، يَنْظُرُ الفَاشِلُ إِلَى مَا ذَهَبَ، وَهَذَا فَرْقُ النَّظَرِ لَا فَرْقُ القُدْرَةِ.",
+   "ar": "While the successful man looks at what remains, the failing one looks at what is gone, and that is a difference of gaze, not of ability. (بينما ... ينظر; ما بقيَ / ما ذهبَ; فرقُ النظرِ لا فرقُ القدرةِ)",
+   "bytes": 70701
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "ar-c1-day27-s08",
+   "en": "مَنْ لَامَ غَيْرَهُ عَلَى فَشَلِهِ لَمْ يَتَعَلَّمْ مِنْهُ شَيْئًا، لِأَنَّهُ أَخْرَجَ السَّبَبَ مِنْ يَدِهِ.",
+   "ar": "Whoever blames someone else for his failure learns nothing from it, because he has put the cause out of his own hands. (من لام; لم يتعلّمْ; لأنه; أخرج السببَ من يده)",
+   "bytes": 55341
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "ar-c1-day27-s09",
+   "en": "تُعَدُّ إِعَادَةُ المُحَاوَلَةِ بَعْدَ الفَشَلِ أَهَمَّ مَهَارَةٍ فِي الحَيَاةِ، وَهِيَ مَهَارَةٌ تُعَلَّمُ لَا تُورَثُ.",
+   "ar": "Trying again after failure counts as the most important skill in life, and it is a skill taught, not inherited. (تُعدّ passive; أهمَّ مهارةٍ; هي مهارةٌ تُعلَّم, passive; لا تُورَث, passive)",
+   "bytes": 69741
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "ar-c1-day27-s10",
+   "en": "الحَقِيقَةُ أَنَّ الفَشَلَ لَا يُعَلِّمُ شَيْئًا إِذَا لَمْ نَتَوَقَّفْ عِنْدَهُ وَنَسْأَلْهُ عَنْ سَبَبِهِ.",
+   "ar": "The truth is that failure teaches nothing if we do not stop at it and ask it for its cause. (الحقيقة أنّ; لا يعلّم شيئًا إذا; لم نتوقّفْ ... ونسألْه, both verbs jussive after لم)",
+   "bytes": 63405
+  }
+ ]
+}

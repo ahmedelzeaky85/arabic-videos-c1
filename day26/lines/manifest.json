@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "ar-c1-day26-s01",
+   "en": "لَيْسَ التَّعَلُّمُ مَرْحَلَةً تَنْتَهِي بِشَهَادَةٍ، وَإِنَّمَا عَادَةٌ تَبْدَأُ بَعْدَهَا.",
+   "ar": "Learning is not a stage that ends with a certificate but a habit that begins after it. (ليس ... وإنّما; مرحلةً تنتهي, indefinite with a relative; بعدها)",
+   "bytes": 56109
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "ar-c1-day26-s02",
+   "en": "مَنْ تَرَكَ التَّعَلُّمَ بَعْدَ المَدْرَسَةِ بَقِيَ عِنْدَهُ مَا كَانَ يَعْرِفُهُ فِي الثَّامِنَةَ عَشْرَةَ.",
+   "ar": "Whoever leaves learning behind after school is left with what he knew at eighteen. (من ترك; بقِيَ عنده ما كان يعرفه)",
+   "bytes": 51885
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "ar-c1-day26-s03",
+   "en": "إِذَا لَمْ تَتَعَلَّمْ شَيْئًا جَدِيدًا فِي يَوْمٍ فَإِنَّ ذَلِكَ اليَوْمَ لَمْ يُضِفْ إِلَيْكَ شَيْئًا.",
+   "ar": "If you learn nothing new in a day, that day has added nothing to you. (إذا لم تتعلّمْ; فإنّ; لم يُضفْ إليك)",
+   "bytes": 51309
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "ar-c1-day26-s04",
+   "en": "كَثِيرًا مَا نَتَعَلَّمُ مِنْ أَخْطَائِنَا أَكْثَرَ مِمَّا نَتَعَلَّمُ مِنْ نَجَاحِنَا، لِأَنَّ الخَطَأَ يُجْبِرُنَا عَلَى النَّظَرِ.",
+   "ar": "We often learn more from our mistakes than from our successes, because a mistake forces us to look. (كثيرًا ما; أكثرَ من; لأنّ; يُجبرنا على)",
+   "bytes": 68205
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "ar-c1-day26-s05",
+   "en": "نِعْمَ المُعَلِّمُ مَنْ يَجْعَلُكَ تَسْأَلُ، وَبِئْسَ المُعَلِّمُ مَنْ يَجْعَلُكَ تَحْفَظُ فَقَطْ.",
+   "ar": "What a good teacher is the one who makes you ask; what a bad teacher is the one who makes you merely memorise. (نعم and بئس are verbs of praise and blame with a definite subject; من يجعلُك)",
+   "bytes": 56109
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "ar-c1-day26-s06",
+   "en": "لَوْ تَوَقَّفَ الإِنْسَانُ عَنِ التَّعَلُّمِ عِنْدَ الثَّلَاثِينَ لَتَجَمَّدَ نِصْفُ المُجْتَمَعِ فِي مَكَانِهِ.",
+   "ar": "If a person stopped learning at thirty, half of society would freeze in place. (لو + past with لَـ + past; عند الثلاثين; لَتَجمّد)",
+   "bytes": 52461
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "ar-c1-day26-s07",
+   "en": "تُعَدُّ القِرَاءَةُ أَرْخَصَ طَرِيقٍ لِتَعَلُّمِ مَا لَمْ نُجَرِّبْهُ، وَهَذَا مَا يَجْهَلُهُ كَثِيرُونَ.",
+   "ar": "Reading counts as the cheapest way to learn what we have not lived, and that is what many people ignore. (تُعدّ passive; أرخصَ طريقٍ; لِتعلّمِ, masdar; ما لم نجرّبه; ما يجهله كثيرون)",
+   "bytes": 58605
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "ar-c1-day26-s08",
+   "en": "مَا أَسْرَعَ أَنْ يَنْسَى الإِنْسَانُ مَا تَعَلَّمَهُ بِالحِفْظِ، وَمَا أَبْطَأَ نِسْيَانَهُ لِمَا تَعَلَّمَهُ بِالعَمَلِ.",
+   "ar": "How quickly a person forgets what he learned by memorising, and how slow he is to forget what he learned by doing. (ما أسرعَ and ما أبطأَ are the exclamatory ما of wonder; ما تعلّمه)",
+   "bytes": 58029
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "ar-c1-day26-s09",
+   "en": "يَتَعَلَّمُ الطِّفْلُ لُغَتَهُ بِأَنْ يَسْمَعَ سَنَتَيْنِ قَبْلَ أَنْ يَقُولَ كَلِمَةً، وَنَحْنُ نَتَعَجَّلُ النَّتَائِجَ.",
+   "ar": "A child learns his language by listening for two years before saying a word, and we are impatient for results. (بأنْ يسمعَ; قبل أنْ يقولَ; ونحن نتعجّل, a hāl clause)",
+   "bytes": 59949
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "ar-c1-day26-s10",
+   "en": "الخُلَاصَةُ أَنَّ مَنْ لَمْ يَتَعَلَّمْ فِي الكِبَرِ لَمْ يَفْهَمْ أَنَّ التَّعَلُّمَ لَيْسَ لِلصِّغَارِ وَحْدَهُ.",
+   "ar": "The conclusion is that whoever does not learn in later life has never understood that learning is not for the young alone. (الخلاصة أنّ; من لم يتعلّمْ; أنّ التعلّمَ ليس للصغارِ وحدَه)",
+   "bytes": 60525
+  }
+ ]
+}
