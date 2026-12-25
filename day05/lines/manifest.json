@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ar-c1-day05-s01",
+   "en": "الذَّاكِرَةُ لَيْسَتْ خَزَانَةً تُحْفَظُ فِيهَا الأَحْدَاثُ، بَلْ غُرْفَةُ عَمَلٍ يُعَادُ تَرْتِيبُهَا كُلَّمَا اِحْتَجْنَا.",
+   "ar": "Memory is not a storeroom where events are kept, but a workroom rearranged whenever we need it. (ليست ... بل; تُحفظ passive; كلّما + verb = whenever)",
+   "bytes": 62061
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ar-c1-day05-s02",
+   "en": "يَنْسَى الإِنْسَانُ مَا يُؤْلِمُهُ أَكْثَرَ مِمَّا يَنْسَى مَا يُفْرِحُهُ، وَهَذَا نِظَامُ دِفَاعٍ لَا عَيْبَ فِيهِ.",
+   "ar": "A person forgets what pains him more than he forgets what gladdens him, and that is a defence system with no fault in it. (أكثر مما comparative; ما يؤلمه is a relative ما; لا عيبَ فيه is la of genus negation)",
+   "bytes": 63405
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ar-c1-day05-s03",
+   "en": "لَمْ تُكْتَبْ كَثِيرٌ مِنَ الحَقَائِقِ لِأَنَّ مَنْ عَاشَهَا لَمْ يَجِدْ مَنْ يَسْمَعُهُ.",
+   "ar": "Many truths went unwritten because the one who lived them found no one to hear him. (لم تُكتب passive; لأنّ; من يسمعه = someone to hear him)",
+   "bytes": 44589
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ar-c1-day05-s04",
+   "en": "إِذَا نَسِيَ شَعْبٌ مَاضِيَهُ فَإِنَّهُ يُعِيدُ أَخْطَاءَهُ، وَإِذَا حَفِظَهُ حَرْفًا حَرْفًا فَإِنَّهُ يَبْقَى أَسِيرًا لَهُ.",
+   "ar": "If a people forgets its past it repeats its mistakes, and if it keeps it word for word it stays its prisoner. (إذا with the past in both halves; حرفًا حرفًا = word for word by repetition)",
+   "bytes": 71661
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ar-c1-day05-s05",
+   "en": "الذَّاكِرَةُ الجَمَاعِيَّةُ تُصْنَعُ كَمَا تُصْنَعُ الأَسَاطِيرُ، بِالاِخْتِيَارِ وَالحَذْفِ أَكْثَرَ مِمَّا بِالتَّسْجِيلِ.",
+   "ar": "Collective memory is made the way legends are made, by choosing and deleting more than by recording. (تُصنع passive in both halves; كما = just as; أكثر مما)",
+   "bytes": 62445
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ar-c1-day05-s06",
+   "en": "كَادَتْ صُورَةُ المَاضِي أَنْ تَطْمِسَ لَوْلَا أَنَّ أَحَدًا كَتَبَهَا فِي وَقْتِهَا.",
+   "ar": "The image of the past nearly faded, had not someone written it down in its own time. (كادت أنْ = was on the point of; لولا أنّ = had it not been that)",
+   "bytes": 45741
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ar-c1-day05-s07",
+   "en": "لَيْسَ النِّسْيَانُ عَدُوًّا لِلذَّاكِرَةِ، بَلْ هُوَ جُزْءٌ مِنْهَا، فَلَوْلَا النِّسْيَانُ لَاخْتَنَقَتِ الأَذْهَانُ بِالتَّفَاصِيلِ.",
+   "ar": "Forgetting is not the enemy of memory but part of it; but for forgetting, minds would choke on details. (ليس ... بل; فلولا ... لَـ = for, but for X, Y would have)",
+   "bytes": 72045
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ar-c1-day05-s08",
+   "en": "مَا يَتَذَكَّرُهُ الجِيلُ الجَدِيدُ عَنْ جَدِّهِ أَقَلُّ مِمَّا يَتَذَكَّرُهُ عَنْ نَفْسِهِ، وَهَذَا فَقْدٌ لَا يُعَوَّضُ بِالكُتُبِ.",
+   "ar": "What the new generation remembers about its grandfather is less than what it remembers about itself, and that is a loss books cannot make up. (ما ... أقلّ مما; لا يُعوَّض passive = cannot be compensated)",
+   "bytes": 71469
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ar-c1-day05-s09",
+   "en": "تَحْتَاجُ الذَّاكِرَةُ إِلَى مَنْ يُذَكِّرُهَا، وَلِهَذَا كُتِبَتِ التَّوَارِيخُ، وَإِنْ كَانَ فِيهَا مَا لَمْ يَحْدُثْ.",
+   "ar": "Memory needs someone to remind it, and that is why histories are written, even if they contain what never happened. (إلى من يذكّرها; كُتبت passive; وإنْ كان = although, with the lightened إنْ)",
+   "bytes": 60909
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ar-c1-day05-s10",
+   "en": "الحَقِيقَةُ أَنَّ مَا نَخْتَارُ نِسْيَانَهُ يَقُولُ عَنَّا أَكْثَرَ مِمَّا نَخْتَارُ تَذَكُّرَهُ.",
+   "ar": "The truth is that what we choose to forget says more about us than what we choose to remember. (الحقيقة أنّ; ما نختار نسيانَه is a relative ما with its object; أكثر مما)",
+   "bytes": 51501
+  }
+ ]
+}

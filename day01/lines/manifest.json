@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 1,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "ar-c1-day01-s01",
+   "en": "تُعْتَبَرُ اللُّغَةُ الأُمُّ أَكْثَرَ مِنْ مُجَرَّدِ وَسِيلَةِ تَوَاصُلٍ، إِذْ تَحْمِلُ فِي بِنْيَتِهَا طَرِيقَةَ أَهْلِهَا فِي النَّظَرِ إِلَى العَالَمِ.",
+   "ar": "The mother tongue is considered more than a mere means of communication, since it carries in its structure its people's way of looking at the world. (تُعتبر is passive of اعتبر; إذ introduces the reason)",
+   "bytes": 72045
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "ar-c1-day01-s02",
+   "en": "لَا يُوجَدُ شَعْبٌ حَافَظَ عَلَى هُوِيَّتِهِ وَلَمْ يُحَافِظْ عَلَى لُغَتِهِ، وَلِهَذَا تُعَدُّ اللُّغَةُ خَزِينَةَ الذَّاكِرَةِ الجَمَاعِيَّةِ.",
+   "ar": "There is no people that kept its identity without keeping its language, and that is why the language counts as the treasury of collective memory. (لا يوجد ... ولم = there is no X that did A without B; تُعدُّ passive of عدَّ; خزينةَ is the second object)",
+   "bytes": 77421
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "ar-c1-day01-s03",
+   "en": "لَا تَكْشِفُ اللُّغَةُ عَنْ صَاحِبِهَا كَشْفًا تَامًّا، وَإِنَّمَا تُلْمِحُ إِلَى مَا لَا يَسْتَطِيعُ أَنْ يَقُولَهُ صَرَاحَةً.",
+   "ar": "Language does not reveal its owner completely; it only hints at what he cannot say plainly. (كشفًا تامًّا is a maf'ul mutlaq intensifying the verb; وإنّما restricts the claim)",
+   "bytes": 56685
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "ar-c1-day01-s04",
+   "en": "مَنْ أَرَادَ أَنْ يَفْهَمَ شَعْبًا فَلْيَقْرَأْ أَمْثَالَهُ الشَّعْبِيَّةَ، فَإِنَّهَا تَحْتَوِي عَلَى خُلَاصَةِ تَجَارِبِهِ فِي سُطُورٍ قَلِيلَةٍ.",
+   "ar": "Whoever wants to understand a people should read its proverbs, for they hold the essence of its experience in a few lines. (فَلْيَقْرَأْ takes lām al-amr with the jussive; فإنّ gives the justification)",
+   "bytes": 75885
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "ar-c1-day01-s05",
+   "en": "لَوْلَا اللُّغَةُ لَمَا اسْتَطَاعَ جِيلٌ أَنْ يُسَلِّمَ لِلْجِيلِ الَّذِي بَعْدَهُ مَا تَعَلَّمَهُ مِنْ تَجَارِبَ.",
+   "ar": "But for language, no generation could have handed the next one what it had learned from experience. (لولا ... لما = but for X, Y would not have; أنْ يُسلِّمَ is a verbal-noun clause)",
+   "bytes": 58029
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "ar-c1-day01-s06",
+   "en": "تُتَرْجَمُ الأَفْكَارُ بَيْنَ اللُّغَاتِ، غَيْرَ أَنَّ ظِلَالَ المَعْنَى تَبْقَى عَالِقَةً فِي اللُّغَةِ الأَصْلِيَّةِ.",
+   "ar": "Ideas are translated between languages, yet the shadows of meaning stay caught in the original. (تُترجم is passive; غير أنّ means however)",
+   "bytes": 51501
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "ar-c1-day01-s07",
+   "en": "لَيْسَ الاِنْتِمَاءُ إِلَى لُغَةٍ بِحَاجِزٍ يَمْنَعُ تَعَلُّمَ غَيْرِهَا، بَلْ هُوَ أَرْضٌ تَنْبُتُ فِيهَا لُغَاتٌ أُخْرَى.",
+   "ar": "Belonging to one language is not a barrier that blocks learning another; it is ground in which other languages grow. (ليس ... بِـ carries the redundant bā'; بل contrasts the two images)",
+   "bytes": 66285
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "ar-c1-day01-s08",
+   "en": "كَادَ جِيلٌ كَامِلٌ أَنْ يَنْسَى حُرُوفَ لُغَتِهِ لَوْلَا جُهُودُ مُعَلِّمِينَ قَلَائِلَ أَدْرَكُوا الخَطَرَ.",
+   "ar": "A whole generation came close to forgetting its letters, had it not been for a few teachers who saw the danger. (كادَ أنْ = was on the point of; لولا = had it not been for)",
+   "bytes": 57069
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "ar-c1-day01-s09",
+   "en": "أَمَّا اللُّغَةُ الَّتِي تُدَرَّسُ فِي المَدْرَسَةِ وَلَا تُسْتَعْمَلُ فِي البَيْتِ، فَإِنَّهَا تَظَلُّ غَرِيبَةً عَلَى صَاحِبِهَا.",
+   "ar": "As for the language taught at school but never used at home, it stays a stranger to its own speaker. (أمّا ... فإنّ frames the topic and its comment; تُدرَّس and تُستعمل are passive)",
+   "bytes": 60141
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "ar-c1-day01-s10",
+   "en": "الحُكْمُ عَلَى لُغَةٍ بِأَنَّهَا قَاصِرَةٌ حُكْمٌ يَكْشِفُ عَنْ صَاحِبِهِ أَكْثَرَ مِمَّا يَكْشِفُ عَنِ اللُّغَةِ نَفْسِهَا.",
+   "ar": "To judge a language as limited is a judgement that reveals the judge more than it reveals the language. (الحكم على ... بأنّها = judging X to be Y; أكثر مما is the comparative of quantity)",
+   "bytes": 58989
+  }
+ ]
+}

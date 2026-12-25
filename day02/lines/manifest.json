@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "ar-c1-day02-s01",
+   "en": "تَقَدَّمَ العِلْمُ فِي قَرْنٍ وَاحِدٍ أَكْثَرَ مِمَّا تَقَدَّمَ فِي قُرُونٍ سَابِقَةٍ، فَأَصْبَحَ السُّؤَالُ الأَخْلَاقِيُّ أَعْجَلَ مِنْ أَيِّ وَقْتٍ مَضَى.",
+   "ar": "Science advanced more in one century than in the centuries before it, so the ethical question has become more urgent than at any time past. (أكثر مما compares the two advances; أصبح takes the accusative predicate أعجلَ)",
+   "bytes": 76269
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "ar-c1-day02-s02",
+   "en": "يُطْرَحُ اليَوْمَ سُؤَالٌ لَمْ يَكُنْ مَطْرُوحًا قَبْلَ عَقْدَيْنِ: هَلْ يَحِقُّ لَنَا أَنْ نُغَيِّرَ الجِينَ البَشَرِيَّ؟",
+   "ar": "A question is being asked today that was not asked two decades ago: are we entitled to alter the human gene? (يُطرح is passive; يحقّ لنا أنْ = are we entitled to; لم يكن مطروحًا is كان with a passive participle)",
+   "bytes": 62445
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "ar-c1-day02-s03",
+   "en": "مَا كُلُّ مَا يُمْكِنُ عَمَلُهُ يَجِبُ عَمَلُهُ، وَإِنَّمَا يَجِبُ أَنْ نَسْأَلَ عَنْ ثَمَنِهِ الأَخْلَاقِيِّ قَبْلَ تَنْفِيذِهِ.",
+   "ar": "Not everything that can be done must be done; we must ask its ethical price before carrying it out. (ما كلّ ما = not everything that; عملُه is a masdar as subject; وإنّما restricts)",
+   "bytes": 62829
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "ar-c1-day02-s04",
+   "en": "إِذَا اسْتَطَاعَ العِلْمُ أَنْ يُنْقِذَ حَيَاةً وَعَجَزَ عَنْ أَنْ يُحْسِنَ الاِسْتِعْمَالَ، فَالخَطَأُ لَيْسَ فِي العِلْمِ بَلْ فِيمَنْ يَسْتَعْمِلُهُ.",
+   "ar": "If science can save a life but cannot manage its own use well, the fault lies not in science but in whoever uses it. (إذا with the past sets a real condition; عجز عن + masdar; ليس في ... بل في)",
+   "bytes": 78189
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "ar-c1-day02-s05",
+   "en": "عَالِمٌ لَا يَعْرِفُ شَيْئًا عَنْ فَلْسَفَةِ عِلْمِهِ كَمَنْ يَقُودُ سَفِينَةً وَهُوَ لَا يَعْرِفُ مَوَانِئَ الوُصُولِ.",
+   "ar": "A scientist who knows nothing of the philosophy of his science is like one steering a ship without knowing the ports of arrival. (كَمَنْ = like the one who; وهو لا يعرف is a hāl clause giving the state)",
+   "bytes": 66669
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "ar-c1-day02-s06",
+   "en": "لَمْ يَعُدِ السُّؤَالُ: هَلْ نَسْتَطِيعُ؟ بَلْ صَارَ: هَلْ يَجِبُ أَنْ نَفْعَلَ ذَلِكَ، وَمَتَى؟",
+   "ar": "The question is no longer: can we? It has become: should we, and when? (لم يعد = is no longer; صار takes an accusative predicate)",
+   "bytes": 58221
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "ar-c1-day02-s07",
+   "en": "يُعَابُ عَلَى العَالِمِ أَنْ يُقَدِّمَ نَتِيجَةً قَبْلَ أَنْ يَتَأَكَّدَ مِنْهَا، لِأَنَّ خَطَأً وَاحِدًا قَدْ يُمْحَى بِهِ عَمَلُ سَنَوَاتٍ.",
+   "ar": "A scientist is blamed for presenting a result before he is sure of it, because a single error may wipe out years of work. (يُعاب على = is blamed for; أنْ يقدّم is a verbal noun as subject; قد + imperfect = may)",
+   "bytes": 75501
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "ar-c1-day02-s08",
+   "en": "التَّجَارِبُ الَّتِي تُجْرَى عَلَى البَشَرِ لَا تُقْبَلُ إِلَّا بِمُوَافَقَةٍ صَرِيحَةٍ، وَهَذَا مَبْدَأٌ لَا يَقْبَلُ الاِسْتِثْنَاءَ.",
+   "ar": "Experiments carried out on human beings are accepted only with explicit consent, and this is a principle that admits no exception. (تُجرى passive; لا ... إلا = only with; لا يقبل الاستثناءَ = takes no exception)",
+   "bytes": 67245
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "ar-c1-day02-s09",
+   "en": "كُلَّمَا زَادَتْ قُدْرَتُنَا عَلَى التَّحَكُّمِ فِي الطَّبِيعَةِ، زَادَتْ مَسْؤُولِيَّتُنَا عَنْ نَتَائِجِ ذَلِكَ التَّحَكُّمِ.",
+   "ar": "The more our power to control nature grows, the greater our responsibility for the results of that control. (كلّما ... زادت pairs the two increases)",
+   "bytes": 59181
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "ar-c1-day02-s10",
+   "en": "الخُلَاصَةُ أَنَّ العِلْمَ أَدَاةٌ لَا تَحْمِلُ قِيمَةً فِي ذَاتِهَا، وَإِنَّمَا تَكْتَسِبُ قِيمَتَهَا مِمَّنْ يَسْتَخْدِمُهَا.",
+   "ar": "The conclusion is that science is a tool carrying no value in itself; it takes its value from whoever uses it. (الخلاصة أنّ + clause; في ذاتها = in itself; وإنّما restricts; مِمَّنْ = from the one who)",
+   "bytes": 66669
+  }
+ ]
+}

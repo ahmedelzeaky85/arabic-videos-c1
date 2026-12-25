@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "ar-c1-day04-s01",
+   "en": "يُقَالُ إِنَّ الفَنَّ مِرْآةُ المُجْتَمَعِ، وَالحَقِيقَةُ أَنَّهُ مِرْآةٌ تُظْهِرُ مَا لَا يُرِيدُ المُجْتَمَعُ أَنْ يَرَاهُ.",
+   "ar": "It is said that art is the mirror of society, but the truth is that it is a mirror showing what society does not want to see. (يُقال passive; إنّ after قال; الحقيقة أنّ = the truth is that)",
+   "bytes": 71085
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "ar-c1-day04-s02",
+   "en": "لَمْ يَكْتُبِ الشُّعَرَاءُ قَصَائِدَهُمْ لِيُعْجِبُوا الحُكَّامَ، بَلْ لِيَبْقَى مَا رَأَوْهُ حَيًّا بَعْدَ أَنْ يَرْحَلُوا.",
+   "ar": "The poets did not write their poems to please the rulers, but so that what they saw would stay alive after they were gone. (لِـ + subjunctive marks purpose; بل contrasts; بعد أنْ + verb)",
+   "bytes": 60141
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "ar-c1-day04-s03",
+   "en": "الفَنُّ الجَيِّدُ لَا يُقَدِّمُ أَجْوِبَةً جَاهِزَةً، وَإِنَّمَا يَتْرُكُ السُّؤَالَ مَفْتُوحًا لِمَنْ يَأْتِي بَعْدَهُ.",
+   "ar": "Good art does not hand over ready answers; it leaves the question open for whoever comes after it. (لا ... وإنّما; لمن = for the one who)",
+   "bytes": 60909
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "ar-c1-day04-s04",
+   "en": "كَثِيرًا مَا يُتَّهَمُ الفَنُّ بِأَنَّهُ تَرَفٌ، وَهَذَا حُكْمٌ يَصْدُرُ عَمَّنْ لَمْ يَحْتَجْ يَوْمًا إِلَى مَا يَقُولُهُ الفَنُّ.",
+   "ar": "Art is often accused of being a luxury, and that is a judgement issuing from one who has never once needed what art says. (كثيرًا ما + passive = often; عمّن = عن من; لم يحتجْ = has never needed)",
+   "bytes": 70125
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "ar-c1-day04-s05",
+   "en": "بَيْنَمَا كَانَ النَّاسُ يَنْتَظِرُونَ خَبَرًا عَنْ حَرْبٍ، كَانَ الشَّاعِرُ يَكْتُبُ عَنْ زَهْرَةٍ فِي نَافِذَةٍ.",
+   "ar": "While people were waiting for news of a war, the poet was writing about a flower in a window. (بينما ... كان pairs two past continuous states)",
+   "bytes": 53805
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "ar-c1-day04-s06",
+   "en": "الأَعْمَالُ الفَنِّيَّةُ الَّتِي تُصْنَعُ لِتُرْضِيَ الجَمِيعَ تَنْسَاهُمُ الجَمِيعُ بَعْدَ أُسْبُوعٍ.",
+   "ar": "Works of art made to please everyone are forgotten by everyone within a week. (تُصنع passive; لِـ + subjunctive marks purpose; تنساهم الجميع fronts the object before its subject)",
+   "bytes": 50349
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "ar-c1-day04-s07",
+   "en": "لَوْ حُسِبَ الفَنُّ بِمِقْدَارِ مَا يُدِرُّ مِنْ مَالٍ لَاخْتَفَى نِصْفُ مَا نَعْتَزُّ بِهِ مِنْ تُرَاثِنَا.",
+   "ar": "If art were valued by the money it brings in, half of the heritage we are proud of would vanish. (لو + passive past with لَـ + past = unreal condition; ما يُدرّ = what it yields)",
+   "bytes": 56109
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "ar-c1-day04-s08",
+   "en": "فِي كُلِّ مُجْتَمَعٍ فَنٌّ رَسْمِيٌّ يُشْجَعُ وَفَنٌّ آخَرُ يُهْمَلُ، وَالتَّارِيخُ يَحْكُمُ بَيْنَهُمَا بَعْدَ قُرُونٍ.",
+   "ar": "In every society one art is encouraged and another neglected, and history judges between them after centuries. (يُشجَّع and يُهمَل are passive; يحكم بينهما = judges between the two)",
+   "bytes": 80301
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "ar-c1-day04-s09",
+   "en": "إِنَّ مَا يُمَيِّزُ العَمَلَ الفَنِّيَّ عَنْ غَيْرِهِ أَنَّهُ يَقُولُ مَا لَا يَسْتَطِيعُ أَحَدٌ قَوْلَهُ بِطَرِيقَةٍ أُخْرَى.",
+   "ar": "What distinguishes a work of art from anything else is that it says what no one else can say in another way. (إنّ + ما ... أنّ = what distinguishes X is that; قولَه is a masdar as object)",
+   "bytes": 62061
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "ar-c1-day04-s10",
+   "en": "لَا تُقَاسُ عَظَمَةُ الأُمَمِ بِعَدَدِ مَا بَنَتْ، وَإِنَّمَا بِمِقْدَارِ مَا تَرَكَتْ لِلْأَجْيَالِ مِنْ أَثَرٍ.",
+   "ar": "The greatness of nations is not measured by how much they built but by how much of a trace they left for the generations. (لا تُقاس بـ = is not measured by; وإنّما restricts; ما تركت من أثرٍ)",
+   "bytes": 58989
+  }
+ ]
+}

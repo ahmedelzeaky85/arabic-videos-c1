@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 3,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day03-line001.mp3",
+   "sentence_id": "ar-c1-day03-s01",
+   "en": "لَا تُوجَدُ حُرِّيَّةٌ بِلَا مَسْؤُولِيَّةٍ، كَمَا لَا تُوجَدُ مَسْؤُولِيَّةٌ عَمَّنْ لَا يَمْلِكُ حُرِّيَّةَ الاِخْتِيَارِ.",
+   "ar": "There is no freedom without responsibility, just as there is no responsibility for one who has no freedom of choice. (لا توجد = there is no; كما = just as; عمّن = عن + من)",
+   "bytes": 65901
+  },
+  {
+   "line": 2,
+   "file": "day03-line002.mp3",
+   "sentence_id": "ar-c1-day03-s02",
+   "en": "الحُرِّيَّةُ الَّتِي لَا تَعْرِفُ حُدُودًا تَتَحَوَّلُ إِلَى اِسْتِبْدَادٍ صَغِيرٍ يُمَارِسُهُ كُلُّ وَاحِدٍ عَلَى مَنْ حَوْلَهُ.",
+   "ar": "Freedom that knows no limits turns into a small tyranny that each person practises over those around him. (التي relative; يمارسه كلّ واحد is a relative clause with a resumptive pronoun)",
+   "bytes": 66861
+  },
+  {
+   "line": 3,
+   "file": "day03-line003.mp3",
+   "sentence_id": "ar-c1-day03-s03",
+   "en": "مَنْ طَالَبَ بِحَقِّهِ دُونَ أَنْ يَذْكُرَ وَاجِبَهُ فَإِنَّهُ يَطْلُبُ نِصْفَ العَدْلِ لَا العَدْلَ كَامِلًا.",
+   "ar": "Whoever demands his right without mentioning his duty is asking for half of justice, not all of it. (من + verb = whoever; دون أنْ = without; فإنّه answers the condition)",
+   "bytes": 67629
+  },
+  {
+   "line": 4,
+   "file": "day03-line004.mp3",
+   "sentence_id": "ar-c1-day03-s04",
+   "en": "لَيْسَ الرَّقُّ قَدِيمًا فَقَطْ، بَلْ لَهُ صُوَرٌ حَدِيثَةٌ يَصْعُبُ التَّعَرُّفُ عَلَيْهَا لِأَنَّهَا لَا تَسْتَخْدِمُ السَّلَاسِلَ.",
+   "ar": "Slavery is not only ancient; it has modern forms that are hard to recognise because they use no chains. (ليس ... فقط بل; له صورٌ = it has forms; يصعب + masdar as subject)",
+   "bytes": 69165
+  },
+  {
+   "line": 5,
+   "file": "day03-line005.mp3",
+   "sentence_id": "ar-c1-day03-s05",
+   "en": "إِذَا قَبِلَ النَّاسُ أَنْ يُفَكِّرَ عَنْهُمْ غَيْرُهُمْ، فَقَدْ تَنَازَلُوا عَنْ حُرِّيَّةٍ لَمْ يُدْرِكُوا قِيمَتَهَا بَعْدُ.",
+   "ar": "If people accept that someone else think for them, they have given up a freedom whose value they have not yet understood. (إذا with the past for a real condition; فقد + past = have indeed; لم + jussive negates the past)",
+   "bytes": 64749
+  },
+  {
+   "line": 6,
+   "file": "day03-line006.mp3",
+   "sentence_id": "ar-c1-day03-s06",
+   "en": "تُحْمَى الحُرِّيَّةُ بِالقَانُونِ لَا بِالشُّعُورِ، لِأَنَّ الشُّعُورَ يَتَغَيَّرُ وَالقَانُونَ يَبْقَى.",
+   "ar": "Freedom is protected by law, not by feeling, because feeling changes while law remains. (تُحمى is passive; بـ marks the means; لأنّ gives the reason)",
+   "bytes": 59181
+  },
+  {
+   "line": 7,
+   "file": "day03-line007.mp3",
+   "sentence_id": "ar-c1-day03-s07",
+   "en": "عَجِيبٌ أَمْرُ مَنْ يُدَافِعُ عَنْ حُرِّيَّةِ الكَلَامِ ثُمَّ يَصْمُتُ حِينَ يُظْلَمُ جَارُهُ.",
+   "ar": "Strange is the case of one who defends freedom of speech and then falls silent when his neighbour is wronged. (عجيبٌ أمرُ من = strange is the case of the one who; حين = when; يُظلم passive)",
+   "bytes": 51501
+  },
+  {
+   "line": 8,
+   "file": "day03-line008.mp3",
+   "sentence_id": "ar-c1-day03-s08",
+   "en": "لَوْلَا أَنَّ الحُرِّيَّةَ مُكْلِفَةٌ لَاخْتَارَهَا كُلُّ النَّاسِ، وَلَكِنَّ قِلَّةً فَقَطْ تَحْمِلُ ثَمَنَهَا.",
+   "ar": "But for the fact that freedom is costly, everyone would choose it; yet only a few carry its price. (لولا أنّ ... لَـ = but for the fact that; لكنّ + noun; قِلَّةً فَقَطْ = only a few)",
+   "bytes": 59565
+  },
+  {
+   "line": 9,
+   "file": "day03-line009.mp3",
+   "sentence_id": "ar-c1-day03-s09",
+   "en": "الأُمَّةُ الَّتِي تَخَافُ أَبْنَاءَهَا لَا تَسْتَطِيعُ أَنْ تَبْنِيَ مُسْتَقْبَلًا تَثِقُ فِيهِ بِأَبْنَاءِ غَيْرِهَا.",
+   "ar": "A nation that fears its own sons cannot build a future in which it trusts the sons of others. (التي relative; تثق فيه is a relative clause attached to مستقبل)",
+   "bytes": 55341
+  },
+  {
+   "line": 10,
+   "file": "day03-line010.mp3",
+   "sentence_id": "ar-c1-day03-s10",
+   "en": "الحُرِّيَّةُ لَيْسَتْ فِعْلَ مَا نَشَاءُ، وَإِنَّمَا أَنْ نَشَاءَ مَا يَجِبُ أَنْ نَفْعَلَهُ.",
+   "ar": "Freedom is not doing what we wish; it is wishing what we ought to do. (ليست فعلَ = ليس with a predicate noun; وإنّما restricts; ما يجبُ أنْ نفعله)",
+   "bytes": 57069
+  }
+ ]
+}
