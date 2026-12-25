@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "ar-c1-day20-s01",
+   "en": "لَيْسَ الخَوْفُ عَدُوَّ الأَمَلِ، بَلْ هُوَ مَا يَجْعَلُ الأَمَلَ جِدًّا لَا كَلَامًا.",
+   "ar": "Fear is not the enemy of hope; it is what makes hope serious rather than talk. (ليس ... بل; ما يجعل takes two objects, الأملَ جِدًّا)",
+   "bytes": 49005
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "ar-c1-day20-s02",
+   "en": "يَخَافُ النَّاسُ مِنَ التَّغْيِيرِ لِأَنَّهُ يُلْزِمُهُمْ أَنْ يَتْرُكُوا مَا يَعْرِفُونَهُ، وَالمَجْهُولُ أَثْقَلُ مِنَ الثَّقِيلِ.",
+   "ar": "People fear change because it obliges them to leave what they know, and the unknown is heavier than the heavy. (لأنّه; أنْ يتركوا; ما يعرفونه; أثقلُ من, elative)",
+   "bytes": 70509
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "ar-c1-day20-s03",
+   "en": "إِذَا أَغْلَقْتَ كُلَّ الأَبْوَابِ خَوْفًا مِنَ الخَطَأِ فَإِنَّكَ تُغْلِقُ عَلَى نَفْسِكَ أَيْضًا بَابَ الفُرْصَةِ.",
+   "ar": "If you shut every door for fear of error, you also shut the door of opportunity on yourself. (إذا + past; خوفًا as maf'ul li-ajlihi giving the motive; فإنّك; تُغلق على نفسك)",
+   "bytes": 58605
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "ar-c1-day20-s04",
+   "en": "كَثِيرًا مَا يَكُونُ الأَمَلُ كَذِبًا لَطِيفًا نَقُولُهُ لِأَنْفُسِنَا لِنُكْمِلَ يَوْمًا آخَرَ.",
+   "ar": "Hope is often a gentle lie we tell ourselves so that we can finish one more day. (كثيرًا ما; كذبًا لطيفًا as predicate; نقولُه لأنفسنا; لِنُكملَ, purpose)",
+   "bytes": 51501
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "ar-c1-day20-s05",
+   "en": "مَنْ لَا يَخَافُ شَيْئًا لَا يَحْتَاطُ، وَمَنْ يَخَافُ كُلَّ شَيْءٍ لَا يَعْمَلُ، وَالحِكْمَةُ بَيْنَ الأَمْرَيْنِ.",
+   "ar": "Whoever fears nothing takes no care, and whoever fears everything does nothing, and wisdom lies between the two. (من لا يخاف; لا يحتاط; من يخاف; الحكمةُ بين الأمرين)",
+   "bytes": 64941
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "ar-c1-day20-s06",
+   "en": "لَوْ لَمْ يَكُنْ فِي القَلْبِ أَمَلٌ لَمَا بَنَى أَحَدٌ بَيْتًا وَلَا كَتَبَ كِتَابًا، فَالأَمَلُ هُوَ المَادَّةُ الأُولَى لِلْعَمَلِ.",
+   "ar": "If there were no hope in the heart, no one would have built a house or written a book; hope is the first material of work. (لو لم يكن ... لما; فالأملُ; المادةُ الأولى)",
+   "bytes": 85485
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "ar-c1-day20-s07",
+   "en": "يُقَالُ إِنَّ الأَمَلَ يَخْدَعُ، وَالحَقِيقَةُ أَنَّ اليَأْسَ هُوَ الَّذِي يَخْدَعُ لِأَنَّهُ يُقْنِعُ صَاحِبَهُ بِأَنَّهُ لَا فَائِدَةَ.",
+   "ar": "It is said that hope deceives; the truth is that despair is the deceiver, because it convinces its owner that there is no use. (يُقال إنّ; الحقيقة أنّ; الذي يخدع; لأنّه; بأنّه لا فائدةَ)",
+   "bytes": 72429
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "ar-c1-day20-s08",
+   "en": "الخَوْفُ مِنَ الفَشَلِ يَمْنَعُ أَكْثَرَ مِمَّا يَمْنَعُهُ الفَشَلُ نَفْسُهُ، وَهَذَا مَا يَجِبُ أَنْ نُعِيدَ النَّظَرَ فِيهِ.",
+   "ar": "The fear of failure prevents more than failure itself prevents, and that is what we must reconsider. (أكثر مما; الفشلُ نفسُه emphatic; ما يجبُ أنْ نعيدَ النظرَ فيه)",
+   "bytes": 61101
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "ar-c1-day20-s09",
+   "en": "لَا يُطْلَبُ مِنَ الإِنْسَانِ أَنْ لَا يَخَافَ، وَإِنَّمَا أَنْ يَعْمَلَ وَهُوَ خَائِفٌ إِذَا كَانَ العَمَلُ صَوَابًا.",
+   "ar": "A person is not asked not to be afraid, but to work while afraid, if the work is right. (لا يُطلب passive; أنْ لا يخافَ; وإنّما; وهو خائفٌ as hāl; إذا كان)",
+   "bytes": 64365
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "ar-c1-day20-s10",
+   "en": "الحَقِيقَةُ أَنَّ الأَمَلَ لَيْسَ تَوَقُّعَ الخَيْرِ، وَإِنَّمَا العَمَلُ كَأَنَّ الخَيْرَ قَادِمٌ، وَالفَرْقُ بَيْنَهُمَا كَبِيرٌ.",
+   "ar": "The truth is that hope is not expecting the good but working as though the good were coming, and the difference between the two is great. (الحقيقة أنّ; ليس توقّعَ; وإنّما العملُ; كأنّ; الفرقُ بينهما كبيرٌ)",
+   "bytes": 83949
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "ar-c1-day21-s01",
+   "en": "يُعَدُّ الجَارُ أَقْرَبَ مِنَ الأَخِ فِي كَثِيرٍ مِنَ الأَحْيَانِ، لِأَنَّهُ يَرَى مَا لَا يَرَاهُ الأَخُ البَعِيدُ.",
+   "ar": "A neighbour counts as closer than a brother in many cases, because he sees what the distant brother does not. (يُعدّ passive; أقربَ من; لأنّه; ما لا يراه)",
+   "bytes": 62829
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "ar-c1-day21-s02",
+   "en": "لَا تَعْرِفُ قِيمَةَ الجَارِ إِلَّا حِينَ يَنْقَطِعُ النُّورُ فَتَجِدُ عِنْدَهُ شَمْعَةً.",
+   "ar": "You do not know the worth of a neighbour until the power cuts and you find a candle at his place. (لا ... إلا حين; فتجِد = فَـ of result; عنده شمعةً)",
+   "bytes": 51501
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "ar-c1-day21-s03",
+   "en": "إِذَا لَمْ يَعْرِفِ النَّاسُ أَسْمَاءَ جِيرَانِهِمْ فَإِنَّ الحَيَّ لَمْ يَصِرْ حَيًّا بَعْدُ، وَإِنَّمَا مَجْمُوعَةَ أَبْوَابٍ.",
+   "ar": "If people do not know the names of their neighbours, the quarter has not yet become a quarter; it is a set of doors. (إذا لم يعرفِ, with the kasra; فإنّ; لم يصرْ حيًّا; وإنّما مجموعةَ أبوابٍ)",
+   "bytes": 73581
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "ar-c1-day21-s04",
+   "en": "كَثِيرًا مَا يَشْتَكِي النَّاسُ مِنْ ضَجِيجِ الجَارِ وَلَا يَشْتَكُونَ مِنْ صَمْتِهِ حِينَ يَمْرَضُ.",
+   "ar": "People often complain of a neighbour's noise and never of his silence when he falls ill. (كثيرًا ما; من ضجيج; لا يشتكون من; حين يمرض)",
+   "bytes": 54381
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "ar-c1-day21-s05",
+   "en": "مَنْ أَغْلَقَ بَابَهُ عَلَى نَفْسِهِ لَا يَحِقُّ لَهُ أَنْ يَشْتَكِيَ مِنْ وَحْدَةٍ اِخْتَارَهَا.",
+   "ar": "Whoever shuts his door on himself has no right to complain of a loneliness he chose. (من أغلق; لا يحقّ له أنْ; من وحدةٍ اختارها)",
+   "bytes": 54189
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "ar-c1-day21-s06",
+   "en": "لَوْ سَأَلَ كُلُّ جَارٍ عَنْ جَارِهِ مَرَّةً فِي الشَّهْرِ لَاخْتَفَتْ كَثِيرٌ مِنَ الوَفَيَاتِ المُبَكِّرَةِ.",
+   "ar": "If every neighbour asked after his neighbour once a month, many early deaths would go unnoticed no longer. (لو + past with لَـ; مرّةً في الشهر; كثيرٌ من الوفياتِ as the subject of اختفت)",
+   "bytes": 51501
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "ar-c1-day21-s07",
+   "en": "الجِوَارُ لَيْسَ جِدَارًا مُشْتَرَكًا، وَإِنَّمَا عَهْدٌ صَغِيرٌ بِأَنْ نَحْمِيَ بَعْضُنَا بَعْضًا.",
+   "ar": "Neighbourliness is not a shared wall but a small covenant that we protect one another. (ليس ... وإنّما; عهدٌ صغيرٌ بأنْ; بعضنا بعضًا, reciprocal)",
+   "bytes": 50541
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "ar-c1-day21-s08",
+   "en": "تُبْنَى الأَحْيَاءُ الحَدِيثَةُ بِحَيْثُ لَا يَلْتَقِي السُّكَّانُ، وَهَذَا تَصْمِيمٌ يَخْدِمُ السَّيَّارَاتِ لَا النَّاسَ.",
+   "ar": "Modern quarters are built so that the residents never meet, and that is a design serving cars, not people. (تُبنى passive; بحيث لا يلتقي; تصميمٌ يخدم ... لا ...)",
+   "bytes": 57261
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "ar-c1-day21-s09",
+   "en": "يُقَالُ إِنَّ الجَارَ الجَيِّدَ نِعْمَةٌ، وَالحَقِيقَةُ أَنَّهُ نَتِيجَةُ اِخْتِيَارٍ لَا حَظٍّ.",
+   "ar": "It is said that a good neighbour is a blessing; the truth is that he is the result of a choice, not of luck. (يُقال إنّ; الحقيقة أنّ; نتيجةُ اختيارٍ لا حظٍّ)",
+   "bytes": 58989
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "ar-c1-day21-s10",
+   "en": "الحَقِيقَةُ أَنَّ المُجْتَمَعَ يَبْدَأُ مِنَ العَلَاقَةِ الَّتِي بَيْنَ بَابَيْنِ، لَا مِنَ الخُطَبِ الَّتِي تُقَالُ فِي المَنَابِرِ.",
+   "ar": "The truth is that society begins with the relation between two doors, not with the speeches delivered from pulpits. (الحقيقة أنّ; التي بين بابين; الخطبِ التي تُقال, passive relative)",
+   "bytes": 65709
+  }
+ ]
+}
