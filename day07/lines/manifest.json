@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "ar-c1-day07-s01",
+   "en": "تَكْبُرُ المَدِينَةُ حَتَّى تَبْتَلِعَ القُرَى الَّتِي كَانَتْ تُطْعِمُهَا، ثُمَّ تَشْتَكِي مِنْ نَقْصِ الطَّعَامِ.",
+   "ar": "The city grows until it swallows the villages that used to feed it, then complains of a shortage of food. (حتى + subjunctive = until; التي relative; تشتكي من)",
+   "bytes": 61869
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "ar-c1-day07-s02",
+   "en": "يُولَدُ الإِنْسَانُ فِي الحَيِّ الَّذِي يَعْرِفُهُ، ثُمَّ يَنْتَقِلُ إِلَى مَدِينَةٍ لَا تَعْرِفُهُ، فَيَصِيرُ غَرِيبًا فِي مَكَانَيْنِ.",
+   "ar": "A person is born in the quarter that knows him, then moves to a city that does not know him, and so becomes a stranger in two places. (الذي relative twice; فيصير = فَـ of result + صار with its predicate)",
+   "bytes": 77421
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "ar-c1-day07-s03",
+   "en": "لَا تُقَاسُ المَدِينَةُ بِعُلُوِّ أَبْرَاجِهَا، وَإِنَّمَا بِمِقْدَارِ مَا تَسَعُ لِلْفُقَرَاءِ فِي أَطْرَافِهَا.",
+   "ar": "A city is not measured by the height of its towers but by how much room it holds for the poor on its edges. (لا تُقاس بـ = is not measured by; وإنّما restricts; ما تسع)",
+   "bytes": 58605
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "ar-c1-day07-s04",
+   "en": "الزِّحَامُ لَيْسَ عَدَدَ النَّاسِ فَقَطْ، بَلْ هُوَ الشُّعُورُ بِأَنَّ أَحَدًا لَا يَرَاكَ وَأَنْتَ بَيْنَهُمْ.",
+   "ar": "Crowding is not just the number of people; it is the feeling that no one sees you while you are among them. (ليس ... فقط بل; الشعور بأنّ ... وأنّ; وأنت بينهم is a hāl clause)",
+   "bytes": 62445
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "ar-c1-day07-s05",
+   "en": "كُلَّمَا اِتَّسَعَتِ المَدِينَةُ ضَاقَ الوَقْتُ عَلَى سَاكِنِيهَا، كَأَنَّ المَسَافَةَ تَأْكُلُ السَّاعَاتِ.",
+   "ar": "The more the city spreads, the less time its inhabitants have, as if distance were eating the hours. (كلّما ... ضاق pairs the two clauses; كأنّ = as if)",
+   "bytes": 58221
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "ar-c1-day07-s06",
+   "en": "إِذَا فَقَدَ الحَيُّ سُوقَهُ الصَّغِيرَ فَقَدَ مَا يُشْبِهُ البَيْتَ، وَصَارَ مُجَرَّدَ مَكَانٍ لِلنَّوْمِ.",
+   "ar": "If a quarter loses its small market it loses what resembles a home, and becomes nothing but a place to sleep. (إذا with the past; ما يُشبه = what resembles; صار + predicate)",
+   "bytes": 60525
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "ar-c1-day07-s07",
+   "en": "تُهَدَّمُ الأَحْيَاءُ القَدِيمَةُ بِاسْمِ التَّطْوِيرِ، وَتُبْنَى مَكَانَهَا أَبْرَاجٌ لَا يَسْتَطِيعُ أَهْلُهَا السَّكَنَ فِيهَا.",
+   "ar": "Old quarters are demolished in the name of development, and towers are built in their place that their own people cannot live in. (تُهدَّم and تُبنى are passive; مكانها = in its place; لا يستطيع أهلها)",
+   "bytes": 62445
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "ar-c1-day07-s08",
+   "en": "لَوْلَا الحَدَائِقُ لَاخْتَنَقَ النَّاسُ فِي مُدُنِهِمْ، فَهِيَ الرِّئَةُ الوَحِيدَةُ الَّتِي لَمْ تُبَعْ بَعْدُ.",
+   "ar": "But for the parks, people would suffocate in their cities; they are the only lung not yet sold. (لولا ... لَـ; فهي; التي لم تُبَع, passive with لم)",
+   "bytes": 53805
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "ar-c1-day07-s09",
+   "en": "مَنْ سَكَنَ المَدِينَةَ سَنَوَاتٍ ثُمَّ عَادَ إِلَى قَرْيَتِهِ وَجَدَ أَنَّهُ لَا يَنْتَمِي إِلَى هَذَا وَلَا ذَاكَ.",
+   "ar": "Whoever lives in the city for years and then returns to his village finds that he belongs neither here nor there. (من سكن; لا ... ولا = neither ... nor; وجد أنّ)",
+   "bytes": 70701
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "ar-c1-day07-s10",
+   "en": "المَدِينَةُ العَادِلَةُ لَيْسَتِ الَّتِي تَبْنِي أَكْثَرَ، وَإِنَّمَا الَّتِي تَتْرُكُ لِأَطْفَالِهَا مَكَانًا يَلْعَبُونَ فِيهِ بِأَمَانٍ.",
+   "ar": "A just city is not the one that builds the most but the one that leaves its children a place to play in safety. (ليست التي ... وإنّما التي; مكانًا يلعبون فيه = indefinite noun with a relative clause)",
+   "bytes": 71085
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 6,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ar-c1-day06-s01",
+   "en": "لَيْسَ الأَجْرُ وَحْدَهُ مَا يَبْحَثُ عَنْهُ الإِنْسَانُ فِي عَمَلِهِ، بَلْ يَبْحَثُ أَيْضًا عَنْ مَعْنًى يَجْعَلُ سَاعَاتِهِ مُحْتَمَلَةً.",
+   "ar": "It is not the wage alone that a person seeks in his work; he also seeks a meaning that makes its hours bearable. (ليس ... بل; ما يبحث عنه is a relative ما fronted as predicate; يجعل takes the predicate محتملةً)",
+   "bytes": 69549
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ar-c1-day06-s02",
+   "en": "كَثِيرًا مَا يَخْتَارُ الشَّبَابُ عَمَلًا يَدْفَعُ أَقَلَّ لِأَنَّهُ يُعْطِيهِمْ وَقْتًا يَشْعُرُونَ فِيهِ أَنَّهُمْ أَحْرَارٌ.",
+   "ar": "Young people often choose a job that pays less because it gives them time in which they feel free. (كثيرًا ما + imperfect = often; لأنّ; يشعرون فيه is a relative clause on وقتًا)",
+   "bytes": 63981
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ar-c1-day06-s03",
+   "en": "العَمَلُ الَّذِي يُؤَدَّى بِرُوحٍ آلِيَّةٍ يُنْتِجُ كَثِيرًا وَيَتْرُكُ فِي صَاحِبِهِ فَرَاغًا لَا يُرَى.",
+   "ar": "Work performed in a mechanical spirit produces a great deal and leaves in its doer a void that is not seen. (يُؤدَّى and يُرى are passive; بروحٍ = in a spirit of)",
+   "bytes": 63789
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ar-c1-day06-s04",
+   "en": "إِذَا كَانَ العَمَلُ مُجَرَّدَ وَسِيلَةٍ لِلْبَقَاءِ، فَإِنَّ الإِنْسَانَ يَعِيشُ لِيَعْمَلَ لَا لِيَعِيشَ.",
+   "ar": "If work is nothing but a means of survival, then a person lives in order to work, not works in order to live. (إذا كان ... فإنّ; مجرّد وسيلةٍ; لِـ + verb marks purpose twice)",
+   "bytes": 60525
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ar-c1-day06-s05",
+   "en": "تُعَدُّ البَطَالَةُ خَطَرًا لَا لِأَنَّهَا تُنْقِصُ المَالَ فَقَطْ، وَإِنَّمَا لِأَنَّهَا تُنْقِصُ الشُّعُورَ بِالقِيمَةِ.",
+   "ar": "Unemployment counts as a danger not only because it reduces money but because it reduces the sense of worth. (تُعدّ passive; لا لأنّ ... فقط وإنّما لأنّ; تنقص takes a direct object)",
+   "bytes": 61869
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ar-c1-day06-s06",
+   "en": "مَنْ عَمِلَ لِيُرِيَ النَّاسَ أَنَّهُ يَعْمَلُ فَقَدْ خَسِرَ أَجْرَهُ الحَقِيقِيَّ قَبْلَ أَنْ يَخْسِرَ وَقْتَهُ.",
+   "ar": "Whoever works in order to show people that he is working has lost his real wage before losing his time. (لِيُرِيَ marks purpose; فقد + past = has indeed; قبل أنْ + verb)",
+   "bytes": 55341
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ar-c1-day06-s07",
+   "en": "لَوْ قِيسَ العَمَلُ بِمِقْدَارِ الجُهْدِ لَا بِمِقْدَارِ الوَقْتِ، لَتَغَيَّرَتْ أُجُورُ نِصْفِ النَّاسِ.",
+   "ar": "If work were measured by effort rather than by time, half the people's wages would change. (لو + passive past with لَـ + past; بـ marks the measure)",
+   "bytes": 56301
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ar-c1-day06-s08",
+   "en": "فِي بَعْضِ الشَّرِكَاتِ يُطْلَبُ مِنَ العَامِلِ أَنْ يَبْتَسِمَ أَكْثَرَ مِمَّا يَنْتَجُ، وَهَذَا خَلْطٌ بَيْنَ الإِنْسَانِ وَالآلَةِ.",
+   "ar": "In some companies the worker is asked to smile more than he produces, and that confuses the human being with the machine. (يُطلب passive; أنْ يبتسمَ is a verbal noun as subject; أكثر مما)",
+   "bytes": 72429
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ar-c1-day06-s09",
+   "en": "الرَّاحَةُ لَيْسَتْ ضِدَّ العَمَلِ، بَلْ شَرْطٌ لَهُ، فَمَنْ لَمْ يَرْتَحْ فَلَنْ يُنْتِجَ إِلَّا بِتَكْلِفَةٍ.",
+   "ar": "Rest is not the opposite of work but a condition for it: whoever does not rest will produce only at a cost. (ليست ... بل; فمن لم يرتحْ فلن ينتجْ = whoever does not rest will not produce; لن + subjunctive)",
+   "bytes": 57645
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ar-c1-day06-s10",
+   "en": "الخُلَاصَةُ أَنَّ سُوقَ العَمَلِ يَشْتَرِي الوَقْتَ وَيَبِيعُ الأَمَلَ، وَعَلَى العَامِلِ أَنْ يَعْرِفَ أَيَّهُمَا يَدْفَعُ.",
+   "ar": "The conclusion is that the labour market buys time and sells hope, and the worker must know which of the two he is paying. (الخلاصة أنّ; أيّهما = which of the two; على العامل أنْ)",
+   "bytes": 56109
+  }
+ ]
+}
