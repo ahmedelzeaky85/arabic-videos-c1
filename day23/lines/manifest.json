@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ar-c1-day23-s01",
+   "en": "لَيْسَتِ الشُّهْرَةُ دَلِيلًا عَلَى القِيمَةِ، فَكَثِيرًا مَا يَكُونُ الصَّوْتُ العَالِي أَخْلَى مِنَ الصَّوْتِ الخَفِيضِ.",
+   "ar": "Fame is no proof of worth, for the loud voice is often emptier than the quiet one. (ليست ... ; فكثيرًا ما; أخلَى من, elative)",
+   "bytes": 63405
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ar-c1-day23-s02",
+   "en": "يَشْتَرِي بَعْضُ النَّاسِ الشُّهْرَةَ بِمَا لَا يَمْلِكُونَ، ثُمَّ يَكْتَشِفُونَ أَنَّهُمْ بَاعُوا رَاحَتَهُمْ بِهَا.",
+   "ar": "Some people buy fame with what they do not own, then discover they have sold their peace of mind for it. (يشترون ... بما لا يملكون; ثمّ; باعوا ... بها)",
+   "bytes": 63405
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ar-c1-day23-s03",
+   "en": "إِذَا عَرَفَكَ أَلْفُ إِنْسَانٍ فَإِنَّكَ تَحْمِلُ مَسْؤُولِيَّةَ أَلْفٍ، وَهَذَا مَا لَا يَفْهَمُهُ كَثِيرٌ مِنَ المَشْهُورِينَ.",
+   "ar": "If a thousand people know you, you carry the responsibility of a thousand, and that is what many famous people fail to understand. (إذا + past; فإنّك; ما لا يفهمه كثيرٌ)",
+   "bytes": 65901
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ar-c1-day23-s04",
+   "en": "كَثِيرًا مَا يُقَاسُ الإِنْسَانُ بِعَدَدِ مَنْ يَعْرِفُهُ، وَنَنْسَى أَنَّ الأَصْعَبَ أَنْ يَعْرِفَهُ مَنْ لَا يُحِبُّهُ.",
+   "ar": "A person is often measured by how many know him, and we forget that the harder thing is to be known by one who does not like him. (كثيرًا ما; يُقاس passive; بعددِ من; أنّ الأصعبَ أنْ; من لا يحبّه)",
+   "bytes": 59949
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ar-c1-day23-s05",
+   "en": "لَا تَدُومُ شُهْرَةٌ بُنِيَتْ عَلَى كَذِبٍ، وَإِنْ دَامَتْ سَنَةً فَإِنَّهَا تَسْقُطُ فِي يَوْمٍ.",
+   "ar": "No fame built on a lie lasts; even if it lasts a year, it falls in a day. (لا تدوم; بُنيت, passive relative; وإنْ دامت = even if; فإنّها)",
+   "bytes": 52269
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ar-c1-day23-s06",
+   "en": "مَنْ عَمِلَ لِيَرَاهُ النَّاسُ فَقَدْ أَخَذَ أَجْرَهُ كَامِلًا وَلَمْ يَبْقَ لَهُ شَيْءٌ.",
+   "ar": "Whoever works so that people may see him has taken his wage in full and has nothing left. (لِيَراه marks purpose; فقد أخذ; لم يبقَ له شيءٌ)",
+   "bytes": 49389
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ar-c1-day23-s07",
+   "en": "لَوْ كَانَ النَّاسُ يَرَوْنَ مَا وَرَاءَ الشُّهْرَةِ لَاخْتَارَ كَثِيرٌ مِنْهُمُ الخَفَاءَ.",
+   "ar": "If people saw what lies behind fame, many of them would choose obscurity. (لو + كان; ما وراء; لَاختيار; الخفاءَ)",
+   "bytes": 48621
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ar-c1-day23-s08",
+   "en": "تُصْنَعُ الشُّهْرَةُ بِآلَاتٍ كَثِيرَةٍ، لَكِنَّ القِيمَةَ تُصْنَعُ بِالعَمَلِ وَحْدَهُ.",
+   "ar": "Fame is made by many machines, but worth is made by work alone. (تُصنع passive twice; بآلاتٍ; لكنّ; وحده)",
+   "bytes": 51309
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ar-c1-day23-s09",
+   "en": "يُعَدُّ المَشْهُورُ مَسْؤُولًا عَنْ كُلِّ كَلِمَةٍ، وَهَذَا ثَمَنٌ لَا يَعْرِفُهُ إِلَّا مَنْ دَفَعَهُ.",
+   "ar": "A famous person counts as responsible for every word, and that is a price only the one who paid it knows. (يُعدّ passive; مسؤولًا عن; ثمنٌ لا يعرفه إلا من دفعه)",
+   "bytes": 51309
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ar-c1-day23-s10",
+   "en": "الحَقِيقَةُ أَنَّ القِيمَةَ تَبْقَى بَعْدَ أَنْ تَذْهَبَ الشُّهْرَةُ، وَمَا يَبْقَى بَعْدَ الذَّهَابِ هُوَ الَّذِي يُحْسَبُ.",
+   "ar": "The truth is that worth remains after fame goes, and what remains after the going is what counts. (الحقيقة أنّ; بعد أنْ تذهبَ; ما يبقى ... هو الذي يُحسب, passive)",
+   "bytes": 58029
+  }
+ ]
+}
