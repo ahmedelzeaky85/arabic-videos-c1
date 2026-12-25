@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 18,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "ar-c1-day18-s01",
+   "en": "لَيْسَ الصَّمْتُ عَدَمَ كَلَامٍ، بَلْ كَلَامٌ اِخْتَرْنَا أَنْ لَا نَقُولَهُ.",
+   "ar": "Silence is not the absence of speech; it is speech we chose not to say. (ليس ... بل; كلامٌ اخترنا, indefinite with a relative; أنْ لا نقولَه)",
+   "bytes": 41709
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "ar-c1-day18-s02",
+   "en": "يَتَكَلَّمُ النَّاسُ أَكْثَرَ مِمَّا يَعْلَمُونَ، وَيَصْمُتُونَ أَكْثَرَ مِمَّا يَجِبُ، وَهَذَا خَطَأٌ فِي الحَالَيْنِ.",
+   "ar": "People speak more than they know and stay silent more than they should, and that is a mistake in both cases. (أكثر مما twice; يجبُ without a subject; خطأٌ في الحالين)",
+   "bytes": 67245
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "ar-c1-day18-s03",
+   "en": "إِذَا لَمْ يَكُنْ لَدَيْكَ مَا يُفِيدُ فَالصَّمْتُ أَبْلَغُ مِنْ كَلَامٍ لَا يُقَالُ إِلَّا لِمَلْءِ الفَرَاغِ.",
+   "ar": "If you have nothing useful, silence is more eloquent than speech said only to fill the emptiness. (إذا لم يكن; الصمتُ أبلغُ من; كلامٍ لا يُقال, passive relative; إلا لِـ)",
+   "bytes": 64365
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "ar-c1-day18-s04",
+   "en": "كَثِيرًا مَا يَكْشِفُ الإِنْسَانُ عَنْ نَفْسِهِ فِي صَمْتِهِ أَكْثَرَ مِمَّا يَكْشِفُ فِي سَاعَةِ حَدِيثٍ.",
+   "ar": "A person often reveals himself in his silence more than he does in an hour of talk. (كثيرًا ما; عن نفسه; أكثر مما)",
+   "bytes": 53805
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "ar-c1-day18-s05",
+   "en": "مَنْ قَاطَعَ كُلَّ حَدِيثٍ لِيُثْبِتَ رَأْيَهُ لَمْ يَسْمَعْ شَيْئًا وَلَمْ يُقْنِعْ أَحَدًا.",
+   "ar": "Whoever interrupts every conversation in order to prove his point has heard nothing and convinced no one. (من قاطع; لِيُثبتَ, purpose; لم يسمعْ ... ولم يُقنعْ)",
+   "bytes": 52845
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "ar-c1-day18-s06",
+   "en": "لَوْ سَكَتَ النَّاسُ حِينَ لَا يَعْرِفُونَ لَاخْتَصَرُوا نِصْفَ الخِلَافَاتِ، وَلَكِنَّ الصَّمْتَ يُشْبِهُ الاِعْتِرَافَ بِالجَهْلِ.",
+   "ar": "If people kept silent when they do not know, they would cut half the disputes short; but silence resembles an admission of ignorance. (لو + past with لَـ + past; حين لا يعرفون; لكنّ; يُشبه الاعترافَ)",
+   "bytes": 63021
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "ar-c1-day18-s07",
+   "en": "الكَلِمَةُ الَّتِي تُقَالُ فِي وَقْتِهَا تَعْمَلُ عَمَلَ الدَّوَاءِ، وَالكَلِمَةُ نَفْسُهَا فِي غَيْرِ وَقْتِهَا تَعْمَلُ عَمَلَ السُّمِّ.",
+   "ar": "The word said at its time does the work of medicine, and the same word at the wrong time does the work of poison. (التي relative; تعمل عملَ = does the work of; نفسُها emphatic; في غير وقتها)",
+   "bytes": 72045
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "ar-c1-day18-s08",
+   "en": "يُعَدُّ السُّكُوتُ عَنِ الظُّلْمِ مُشَارَكَةً فِيهِ، وَهَذَا حُكْمٌ قَاسٍ لَكِنَّهُ صَحِيحٌ فِي أَكْثَرِ الأَحْوَالِ.",
+   "ar": "Silence about injustice counts as sharing in it, and that is a harsh judgement but a true one in most cases. (يُعدّ passive; السكوتُ عن; مشاركةً فيه; لكنّه)",
+   "bytes": 72429
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "ar-c1-day18-s09",
+   "en": "لَا يَعْرِفُ قِيمَةَ الكَلَامِ إِلَّا مَنْ فَقَدَ مَنْ يَسْمَعُهُ، وَلَا يَعْرِفُ قِيمَةَ الصَّمْتِ إِلَّا مَنْ قَالَ مَا نَدِمَ عَلَيْهِ.",
+   "ar": "Only one who has lost someone to hear him knows the value of speech, and only one who said what he regretted knows the value of silence. (لا ... إلا twice; من فقد; من يسمعه; ما ندم عليه)",
+   "bytes": 76269
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "ar-c1-day18-s10",
+   "en": "الحَقِيقَةُ أَنَّ أَصْعَبَ مَا فِي الكَلَامِ أَنْ تَعْرِفَ مَتَى تَتَوَقَّفُ، وَأَسْهَلَ مَا فِيهِ أَنْ تَبْدَأَ.",
+   "ar": "The truth is that the hardest thing in speech is knowing when to stop, and the easiest is beginning. (الحقيقة أنّ; أصعبَ ما في الكلامِ أنْ; متى تتوقّفُ; أسهلَ ما فيه)",
+   "bytes": 64749
+  }
+ ]
+}

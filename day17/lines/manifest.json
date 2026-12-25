@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "ar-c1-day17-s01",
+   "en": "لَا تُوجَدُ فُرْصَةٌ تَأْتِي وَحْدَهَا، فَهِيَ تَحْتَاجُ إِلَى مَنْ يَعْرِفُ أَنَّهَا فُرْصَةٌ.",
+   "ar": "No opportunity arrives on its own; it needs someone who knows that it is an opportunity. (لا توجد; فهي; إلى من يعرف أنّها)",
+   "bytes": 55725
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "ar-c1-day17-s02",
+   "en": "يُسَمِّي النَّاسُ الحَظَّ مَا لَمْ يَسْتَطِيعُوا تَفْسِيرَهُ، وَكُلَّمَا جَهِلُوا سَبَبًا سَمَّوْهُ قَدَرًا.",
+   "ar": "People call luck whatever they could not explain, and whenever they do not know a cause they name it fate. (يسمّي ... الحظَّ takes two objects; ما لم يستطيعوا; كلّما ... سمّوه)",
+   "bytes": 64941
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "ar-c1-day17-s03",
+   "en": "إِذَا لَمْ تَكُنْ مُسْتَعِدًّا فَإِنَّ الفُرْصَةَ تَمُرُّ بِجَانِبِكَ كَمَا يَمُرُّ القِطَارُ لِمَنْ لَا يَحْمِلُ تَذْكِرَةً.",
+   "ar": "If you are not ready, the opportunity passes beside you the way the train passes one who holds no ticket. (إذا لم تكن مستعدًّا; فإنّ; كما يمرّ; لمن لا يحمل)",
+   "bytes": 64749
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "ar-c1-day17-s04",
+   "en": "كَثِيرًا مَا تَأْتِي الفُرْصَةُ فِي ثَوْبِ عَمَلٍ شَاقٍّ، فَيَرْفُضُهَا مَنْ يَنْتَظِرُ ثَوْبًا أَنْظَفَ.",
+   "ar": "The opportunity often arrives in the clothes of hard work, and the one waiting for cleaner clothes turns it away. (كثيرًا ما; في ثوب عملٍ شاقٍّ; فيرفضها; من ينتظر)",
+   "bytes": 53229
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "ar-c1-day17-s05",
+   "en": "لَيْسَ عَدْلًا أَنْ نُسَمِّيَ نَجَاحَ النَّاجِحِ حَظًّا، فَإِنَّ ذَلِكَ يُمْحِي سَنَوَاتِ عَمَلِهِ فِي كَلِمَةٍ.",
+   "ar": "It is not fair to call the successful man's success luck, for that wipes out years of his work in a single word. (ليس عدلًا أنْ; نسمّي ... حظًّا; فإنّ; يمحو ... في كلمةٍ)",
+   "bytes": 58029
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "ar-c1-day17-s06",
+   "en": "مَنْ لَمْ يَجِدْ فُرْصَةً فَعَلَيْهِ أَنْ يَصْنَعَهَا، وَمَنْ وَجَدَهَا فَعَلَيْهِ أَنْ يَحْمِلَهَا إِلَى النِّهَايَةِ.",
+   "ar": "Whoever finds no opportunity must make one, and whoever finds one must carry it to the end. (من لم يجدْ; فعليه; من وجدها; حملَها إلى النهاية)",
+   "bytes": 60141
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "ar-c1-day17-s07",
+   "en": "لَوْ حُسِبَ الحَظُّ وَحْدَهُ لَاسْتَرَاحَ الكَسُولُ، وَلَكِنَّ الحَيَاةَ تُكَافِئُ مَنْ يَبْقَى فِي المَيْدَانِ.",
+   "ar": "If luck alone counted, the lazy man would be at ease; but life rewards whoever stays in the field. (لو + passive past with لَـ; وحده; لكنّ; تُكافئ passive; من يبقى)",
+   "bytes": 66285
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "ar-c1-day17-s08",
+   "en": "تُفْتَحُ الأَبْوَابُ لِمَنْ يَقْرَعُهَا مَرَّةً بَعْدَ مَرَّةٍ، وَتُغْلَقُ فِي وَجْهِ مَنْ يَنْتَظِرُ أَنْ تُفْتَحَ لَهُ.",
+   "ar": "Doors open for whoever knocks again and again, and close in the face of whoever waits for them to open by themselves. (تُفتح and تُغلق passive; مرةً بعد مرةٍ; أنْ تُفتحَ, passive subjunctive)",
+   "bytes": 60909
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "ar-c1-day17-s09",
+   "en": "الفُرْصَةُ لَا تَخْتَارُ الأَكْفَأَ دَائِمًا، وَإِنَّمَا تَخْتَارُ الأَقْرَبَ إِلَى البَابِ، وَهَذَا مَا يُغْضِبُ النَّاسَ.",
+   "ar": "The opportunity does not always choose the most capable; it chooses whoever is nearest the door, and that is what angers people. (لا ... وإنّما; الأكفأ and الأقرب, elatives; ما يُغضب)",
+   "bytes": 72045
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "ar-c1-day17-s10",
+   "en": "الخُلَاصَةُ أَنَّ الحَظَّ نِصْفُ الطَّرِيقِ، وَالنِّصْفُ الآخَرُ أَنْ تَكُونَ وَاقِفًا عَلَيْهَا حِينَ يَمُرُّ.",
+   "ar": "The conclusion is that luck is half the road, and the other half is being on that road when it passes. (الخلاصة أنّ; النصفُ الآخرُ أنْ تكونَ; واقفًا as hāl; حين يمرّ)",
+   "bytes": 68589
+  }
+ ]
+}
