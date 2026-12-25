@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 12,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ar-c1-day12-s01",
+   "en": "لَا يُعْرَفُ الجَسَدُ إِلَّا عِنْدَمَا يَشْكُو، وَحِينَ يَشْكُو يَكُونُ قَدْ صَبَرَ طَوِيلًا.",
+   "ar": "The body is known only when it complains, and when it complains it has usually endured a long while. (لا ... إلا = only when; عندما; يكون قد صبر = كان with قد and the past)",
+   "bytes": 52845
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ar-c1-day12-s02",
+   "en": "النَّوْمُ لَيْسَ وَقْتًا ضَائِعًا، بَلْ هُوَ العَمَلُ الأَخْفَى الَّذِي يُصْلِحُ مَا أَفْسَدَهُ النَّهَارُ.",
+   "ar": "Sleep is not wasted time; it is the quietest work, repairing what the day broke. (ليس ... بل; الأخفى, elative as adjective; الذي يُصلح ما أفسده)",
+   "bytes": 55149
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ar-c1-day12-s03",
+   "en": "يَأْكُلُ كَثِيرُونَ أَكْثَرَ مِمَّا يَحْتَاجُونَ لِأَنَّهُمْ يَأْكُلُونَ لِأَسْبَابٍ لَا لِجُوعٍ.",
+   "ar": "Many eat more than they need because they eat for reasons, not for hunger. (أكثر مما; لأنّ; لِـ with لا negating the parallel)",
+   "bytes": 55341
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ar-c1-day12-s04",
+   "en": "إِذَا أَهْمَلْتَ جَسَدَكَ سَنَوَاتٍ فَإِنَّهُ يُطَالِبُكَ بِالحِسَابِ فِي أَقْصَرِ وَقْتٍ، وَلَا يَقْبَلُ تَقْسِيطًا.",
+   "ar": "If you neglect your body for years it demands the account in the shortest time, and accepts no instalments. (إذا + past; فإنّه; يطالبك بالحساب; لا يقبل تقسيطًا)",
+   "bytes": 64941
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ar-c1-day12-s05",
+   "en": "تُعَدُّ الصِّحَةُ النَّفْسِيَّةُ أَغْلَى مِنَ الجَسَدِيَّةِ، وَمَعَ ذَلِكَ يُنْفِقُ النَّاسُ عَلَى الجَسَدِ أَكْثَرَ مِمَّا يُنْفِقُونَ عَلَى النَّفْسِ.",
+   "ar": "Mental health counts as dearer than physical health, and yet people spend on the body more than they spend on the mind. (تُعدّ passive; أغلى من; مع ذلك = nevertheless; أكثر مما)",
+   "bytes": 72429
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ar-c1-day12-s06",
+   "en": "مَنْ ظَنَّ أَنَّ الطَّبِيبَ يَشْفِي وَحْدَهُ فَقَدْ أَخْطَأَ، فَإِنَّ نِصْفَ الشِّفَاءِ يَأْتِي مِنْ إِرَادَةِ المَرِيضِ.",
+   "ar": "Whoever thinks the doctor heals alone is mistaken, for half of healing comes from the patient's will. (من ظنّ أنّ; فقد أخطأ = has indeed erred; فإنّ; نصفَ الشفاءِ as subject)",
+   "bytes": 62061
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ar-c1-day12-s07",
+   "en": "لَوْ كَانَ النَّاسُ يَعْرِفُونَ ثَمَنَ الرَّاحَةِ لَاشْتَرَوْهَا بِكُلِّ مَا يَمْلِكُونَ، وَلَكِنَّهُمْ يَعْرِفُونَهُ بَعْدَ أَنْ يَخْسَرُوهَا.",
+   "ar": "If people knew the price of rest they would buy it with all they own; but they learn it only after losing it. (لو + كان; لَـ + past; بكلّ ما يملكون; بعد أنْ + verb)",
+   "bytes": 74541
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ar-c1-day12-s08",
+   "en": "لَا صِحَّةَ بِلَا حَرَكَةٍ، وَلَا رَاحَةَ بِلَا نَوْمٍ، وَلَا مَعْنَى لِكُلِّ ذَلِكَ إِنْ عَاشَ الإِنْسَانُ وَحِيدًا.",
+   "ar": "There is no health without movement, no rest without sleep, and no meaning to any of it if a person lives alone. (three times the لا of genus negation; لا معنى لـ; إنْ + past)",
+   "bytes": 69165
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ar-c1-day12-s09",
+   "en": "يَشْتَكِي النَّاسُ مِنْ ضِيقِ الوَقْتِ ثُمَّ يَقْضُونَ سَاعَاتٍ فِي مَا لَا يَذْكُرُونَهُ بَعْدَ يَوْمٍ.",
+   "ar": "People complain of how little time they have, then spend hours on what they will not remember a day later. (من ضيق الوقت; ثمّ; ما لا يذكرونه)",
+   "bytes": 53421
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ar-c1-day12-s10",
+   "en": "الحَقِيقَةُ أَنَّ الجَسَدَ أَمَانَةٌ لَا نَمْلِكُهَا، وَإِنَّمَا نَسْتَعِيرُهَا مُدَّةً ثُمَّ نُعِيدُهَا.",
+   "ar": "The truth is that the body is a trust we do not own; we borrow it for a while and then give it back. (الحقيقة أنّ; أمانةٌ لا نملكها; وإنّما; نستعيرها مدّةً)",
+   "bytes": 61101
+  }
+ ]
+}

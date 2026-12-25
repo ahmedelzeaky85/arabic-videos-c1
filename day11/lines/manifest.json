@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "ar-c1-day11-s01",
+   "en": "لَمْ يَكُنِ السَّفَرُ قَطْعَ مَسَافَةٍ فَقَطْ، بَلْ كَانَ خُرُوجًا مِنْ نَفْسٍ كَانَتْ تَظُنُّ أَنَّهَا مَرْكَزُ العَالَمِ.",
+   "ar": "Travel was not only the cutting of a distance; it was a coming out of a self that thought it was the centre of the world. (لم يكن ... فقط بل; كان + predicate; نفسٍ كانت تظنّ)",
+   "bytes": 62445
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "ar-c1-day11-s02",
+   "en": "مَنْ سَافَرَ عَادَ بِعَيْنَيْنِ جَدِيدَتَيْنِ لَا بِحَقِيبَةٍ أَثْقَلَ، وَهَذَا هُوَ الرِّبْحُ الحَقِيقِيُّ.",
+   "ar": "Whoever travels comes back with new eyes, not with a heavier bag, and that is the real profit. (من سافر; بـ = with; هذا هو uses the pronoun of separation)",
+   "bytes": 60909
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "ar-c1-day11-s03",
+   "en": "يُسَافِرُ كَثِيرٌ لِيَهْرُبُوا مِنْ أَنْفُسِهِمْ، فَيَجِدُونَ أَنْفُسَهُمْ فِي كُلِّ مَدِينَةٍ يَصِلُونَ إِلَيْهَا.",
+   "ar": "Many travel to escape themselves, and find themselves in every city they reach. (لِيَهربوا marks purpose; فيجدون = فَـ of result; يصلون إليها relative)",
+   "bytes": 58989
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "ar-c1-day11-s04",
+   "en": "لَا تَعْرِفُ شَعْبًا حَقًّا حَتَّى تَأْكُلَ مَعَهُ وَتَسْمَعَهُ يَشْتِمُ حِينَمَا يَغْضَبُ.",
+   "ar": "You do not truly know a people until you eat with them and hear them curse when they are angry. (لا ... حتى + subjunctive = not until; تسمعه يشتِمُ is a verb of perception with the imperfect; حينما = whenever)",
+   "bytes": 56685
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "ar-c1-day11-s05",
+   "en": "إِذَا سَافَرْتَ وَحْدَكَ فَأَنْتَ مَعَ مَنْ لَا تَعْرِفُ، وَإِذَا سَافَرْتَ مَعَ صَدِيقٍ فَأَنْتَ مَعَ مَنْ تَعْرِفُ، وَالأَوَّلُ أَصْعَبُ وَأَنْفَعُ.",
+   "ar": "If you travel alone you are with those you do not know, and if you travel with a friend you are with one you know; the first is harder and more useful. (إذا + past twice; مع من لا تعرف; the two comparatives أصعب and أنفع)",
+   "bytes": 75309
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "ar-c1-day11-s06",
+   "en": "كَثِيرًا مَا يَكْذِبُ المُسَافِرُ حِينَ يَحْكِي، لَا لِأَنَّهُ كَاذِبٌ، وَإِنَّمَا لِأَنَّ الذَّاكِرَةَ تُجَمِّلُ.",
+   "ar": "A traveller often lies when he tells the story, not because he is a liar but because memory beautifies. (كثيرًا ما; حين يحكي; لا لأنّ ... وإنّما لأنّ)",
+   "bytes": 65325
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "ar-c1-day11-s07",
+   "en": "يُعَدُّ الفَقْدُ أَثْقَلَ مَا يَحْمِلُهُ المُسَافِرُ، وَهُوَ فَقْدُ البَيْتِ لَا فَقْدُ الطَّرِيقِ.",
+   "ar": "Loss is the heaviest thing a traveller carries, and it is the loss of home, not the loss of the road. (أثقل ما = the heaviest thing that; هو فقدُ البيت لا فقدُ الطريق, masdar as predicate with contrast)",
+   "bytes": 58029
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "ar-c1-day11-s08",
+   "en": "لَوْ بَقِيَ النَّاسُ فِي أَمَاكِنِهِمْ لَمَا تَعَلَّمُوا أَنَّ لِلْعَالَمِ لُغَاتٍ كَثِيرَةً تَقُولُ الشَّيْءَ نَفْسَهُ بِطُرُقٍ مُخْتَلِفَةٍ.",
+   "ar": "If people had stayed in their places they would never have learned that the world has many languages saying the same thing in different ways. (لو + past, لما; أنّ + clause as object; الشيءَ نفسَه with the emphatic نفس)",
+   "bytes": 73005
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "ar-c1-day11-s09",
+   "en": "السَّائِحُ الَّذِي يُصَوِّرُ كُلَّ شَيْءٍ وَلَا يَنْظُرُ إِلَى شَيْءٍ يَعُودُ بِصُوَرٍ لَا تَحْمِلُ ذَاكِرَةً.",
+   "ar": "The tourist who photographs everything and looks at nothing comes back with pictures that carry no memory. (الذي relative; لا ينظر إلى شيء; بصُوَرٍ لا تحمل, indefinite noun with a relative clause)",
+   "bytes": 60525
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "ar-c1-day11-s10",
+   "en": "الخُلَاصَةُ أَنَّ السَّفَرَ لَا يُغَيِّرُ الإِنْسَانَ، وَإِنَّمَا يُظْهِرُ مَا كَانَ فِيهِ وَلَمْ يَجِدْ مَنْ يَرَاهُ.",
+   "ar": "The conclusion is that travel does not change a person; it shows what was in him with no one to see it. (الخلاصة أنّ; لا ... وإنّما; ما كان فيه ولم يجدْ من يراه)",
+   "bytes": 68589
+  }
+ ]
+}
