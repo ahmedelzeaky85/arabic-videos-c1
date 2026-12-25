@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ar-c1-day09-s01",
+   "en": "صَارَ الإِنْسَانُ مُتَّصِلًا بِالْعَالَمِ كُلِّهِ وَمُنْقَطِعًا عَنْ جَارِهِ الَّذِي يَسْكُنُ خَلْفَ البَابِ.",
+   "ar": "A person has become connected to the whole world and cut off from the neighbour who lives behind the door. (صار takes two predicates, متصلًا and منقطعًا; الذي relative)",
+   "bytes": 58029
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ar-c1-day09-s02",
+   "en": "لَيْسَتِ الوَحْدَةُ أَنْ تَكُونَ وَحْدَكَ، بَلْ أَنْ تَكُونَ بَيْنَ النَّاسِ وَلَا يَرَاكَ أَحَدٌ.",
+   "ar": "Loneliness is not being alone; it is being among people with no one seeing you. (ليست ... بل; أنْ تكونَ is a verbal noun as predicate; وحدَك = alone)",
+   "bytes": 48045
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ar-c1-day09-s03",
+   "en": "كَثِيرًا مَا نُقَارِنُ حَيَاتَنَا بِحَيَاةِ الآخَرِينَ كَمَا يَعْرِضُونَهَا، فَنَشْعُرُ أَنَّنَا نَاقِصُونَ.",
+   "ar": "We often compare our life with the lives of others as they display them, and so we feel that we are lacking. (كثيرًا ما; كما يعرضونها = as they display it; فنشعر = result)",
+   "bytes": 52845
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ar-c1-day09-s04",
+   "en": "إِذَا اِسْتَطَاعَتِ الشَّاشَةُ أَنْ تُقَرِّبَ البَعِيدَ فَهِيَ قَدْ بَاعَدَتِ القَرِيبَ فِي المُقَابِلِ.",
+   "ar": "If the screen has been able to bring the far near, it has at the same time pushed the near away. (إذا + past; قد + past = has indeed; في المقابل = on the other hand)",
+   "bytes": 48045
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ar-c1-day09-s05",
+   "en": "يُمْكِنُ أَنْ يَكُونَ لِلْإِنْسَانِ أَلْفُ صَدِيقٍ عَلَى الشَّاشَةِ وَلَا أَحَدَ يَحْمِلُ لَهُ دَوَاءً إِذَا مَرِضَ.",
+   "ar": "A person can have a thousand friends on the screen and no one to bring him medicine when he falls ill. (يمكن أنْ; لا أحدَ is the لا of genus negation; يحمل له دواءً relative)",
+   "bytes": 59565
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ar-c1-day09-s06",
+   "en": "التَّقَنِيَّةُ لَا تَصْنَعُ الوَحْدَةَ، وَإِنَّمَا تَكْشِفُ وَحْدَةً كَانَتْ مَوْجُودَةً قَبْلَهَا.",
+   "ar": "Technology does not create loneliness; it uncovers a loneliness that existed before it. (لا ... وإنّما; وحدةً كانت موجودةً = indefinite noun with a relative clause)",
+   "bytes": 50541
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ar-c1-day09-s07",
+   "en": "لَوْ أُغْلِقَتِ الشَّاشَاتُ يَوْمًا لَاخْتَبَرَ النَّاسُ مَهَارَةَ الكَلَامِ الَّتِي نَسُوهَا.",
+   "ar": "If the screens were shut for a day, people would rediscover the skill of conversation they had forgotten. (لو + passive past with لَـ + past; التي نسوها)",
+   "bytes": 47469
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ar-c1-day09-s08",
+   "en": "يُقَالُ إِنَّ التَّقَنِيَّةَ قَرَّبَتِ المَسَافَاتِ، وَالحَقِيقَةُ أَنَّهَا قَرَّبَتِ الأَصْوَاتَ وَأَبْعَدَتِ الوُجُوهَ.",
+   "ar": "It is said that technology brought distances close; the truth is that it brought voices close and sent faces far. (يُقال passive; إنّ after قال; الحقيقة أنّ)",
+   "bytes": 59565
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ar-c1-day09-s09",
+   "en": "الشَّابُّ الَّذِي يَتَحَدَّثُ إِلَى صَاحِبِهِ كِتَابَةً وَهُوَ فِي نَفْسِ الغُرْفَةِ يَخَافُ مِنْ صَمْتٍ لَا يَعْرِفُهُ.",
+   "ar": "The young man who messages his friend while in the same room is afraid of a silence he does not understand. (الذي relative; وهو في نفس الغرفة is a hāl clause; من صمتٍ لا يعرفه)",
+   "bytes": 60909
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ar-c1-day09-s10",
+   "en": "لَيْسَ المَطْلُوبُ أَنْ نَتْرُكَ التَّقَنِيَّةَ، وَإِنَّمَا أَنْ نَعْرِفَ مَتَى نُغْلِقُهَا.",
+   "ar": "What is required is not that we abandon technology but that we know when to shut it. (ليس المطلوبُ أنْ ... وإنّما أنْ; متى + verb = when to)",
+   "bytes": 42285
+  }
+ ]
+}

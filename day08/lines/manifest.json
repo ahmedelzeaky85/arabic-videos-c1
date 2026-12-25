@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ar-c1-day08-s01",
+   "en": "القَانُونُ لَيْسَ عَدْلًا فِي ذَاتِهِ، وَإِنَّمَا هُوَ أَدَاةٌ يَصْنَعُ بِهَا العَادِلُ عَدْلًا وَيَصْنَعُ بِهَا الظَّالِمُ سُلْطَةً.",
+   "ar": "Law is not justice in itself; it is a tool with which the just make justice and the unjust make power. (ليس ... وإنّما; يصنع بها = makes with it; أداةٌ يصنع ... relative clause)",
+   "bytes": 67245
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ar-c1-day08-s02",
+   "en": "يُحْكَمُ بَيْنَ النَّاسِ بِمَا نُطِقَ بِهِ، لَا بِمَا نَوَوْهُ، وَهَذَا قَيْدٌ يَحْمِي أَحْيَانًا وَيُظْلِمُ أَحْيَانًا.",
+   "ar": "People are judged by what was spoken, not by what was intended, and that is a restriction that sometimes protects and sometimes wrongs. (يُحكم passive; بما نُطِقَ به, passive relative; ما نووه)",
+   "bytes": 65709
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ar-c1-day08-s03",
+   "en": "مَنْ طَالَبَ بِالعَدْلِ لِنَفْسِهِ فَقَطْ فَإِنَّهُ يَطْلُبُ نَصِيبَهُ مِنَ الظُّلْمِ لَا العَدْلَ.",
+   "ar": "Whoever demands justice for himself alone is asking for his share of the injustice, not for justice. (لنفسه فقط; فإنّه answers the condition; نصيبه من = his share of)",
+   "bytes": 51501
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ar-c1-day08-s04",
+   "en": "لَا يُعْتَبَرُ الحُكْمُ عَادِلًا إِلَّا إِذَا أَمْكَنَ تَنْفِيذُهُ عَلَى القَاضِي نَفْسِهِ قَبْلَ غَيْرِهِ.",
+   "ar": "A ruling is not considered just unless it could be applied to the judge himself before anyone else. (لا يُعتبر ... إلا إذا = only if; يُعتبر passive; تنفيذُه masdar as subject)",
+   "bytes": 54189
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ar-c1-day08-s05",
+   "en": "كَثِيرًا مَا يَتَأَخَّرُ العَدْلُ حَتَّى يَمُوتَ صَاحِبُ القَضِيَّةِ، وَالعَدْلُ المُتَأَخِّرُ عَدْلٌ نَاقِصٌ.",
+   "ar": "Justice is often delayed until the person in the case has died, and delayed justice is incomplete justice. (كثيرًا ما; حتى + subjunctive; المتأخّر is an active participle used as adjective)",
+   "bytes": 62061
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ar-c1-day08-s06",
+   "en": "إِذَا كَانَ القَانُونُ يُطَبَّقُ عَلَى الضَّعِيفِ وَحْدَهُ فَإِنَّهُ يَتَحَوَّلُ إِلَى عُقُوبَةٍ لَهُ لَا حِمَايَةً.",
+   "ar": "If the law is applied to the weak alone, it turns into a punishment for them, not a protection. (يُطبَّق passive; وحده = alone; يتحوّل إلى X لا Y)",
+   "bytes": 65901
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ar-c1-day08-s07",
+   "en": "شَهِدَ شَاهِدَانِ فَصُدِّقَا، وَشَهِدَ عَشَرَةٌ فَرُفِضُوا، فَالعِبْرَةُ لَيْسَتْ فِي العَدَدِ بَلْ فِي المِصْدَاقِيَّةِ.",
+   "ar": "Two witnesses testified and were believed, ten testified and were rejected, so the point is not the number but the credibility. (فصُدِّقا and فرُفِضوا are passive with فَـ of result; العبرة ليست في ... بل في)",
+   "bytes": 74925
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ar-c1-day08-s08",
+   "en": "لَوْ حَاسَبَ كُلُّ إِنْسَانٍ نَفْسَهُ كَمَا يُحَاسِبُ غَيْرَهُ لَاخْتَفَى نِصْفُ القَضَايَا مِنَ المَحَاكِمِ.",
+   "ar": "If every person held himself to account as he holds others to account, half the cases would vanish from the courts. (لو + past with لَـ + past; كما = as; حاسب نفسه)",
+   "bytes": 64365
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ar-c1-day08-s09",
+   "en": "تُكْتَبُ القَوَانِينُ فِي هُدُوءٍ، وَتُطَبَّقُ فِي ضَجِيجٍ، وَبَيْنَ الهُدُوءِ وَالضَّجِيجِ يَضِيعُ المَعْنَى.",
+   "ar": "Laws are written in calm and applied in noise, and between the calm and the noise the meaning is lost. (تُكتب and تُطبَّق passive; بين ... يضيع)",
+   "bytes": 70701
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ar-c1-day08-s10",
+   "en": "العَدْلُ لَا يَعْنِي أَنْ يَأْخُذَ كُلُّ وَاحِدٍ مِثْلَ الآخَرِ، وَإِنَّمَا أَنْ يَأْخُذَ كُلُّ وَاحِدٍ مَا يَحْتَاجُهُ لِيَسْتَوِيَ مَعَ الآخَرِ.",
+   "ar": "Justice does not mean that everyone takes the same as the other; it means that everyone takes what he needs in order to stand level with the other. (لا يعني أنْ; وإنّما; ما يحتاجه; لِيستويَ marks purpose)",
+   "bytes": 82989
+  }
+ ]
+}
