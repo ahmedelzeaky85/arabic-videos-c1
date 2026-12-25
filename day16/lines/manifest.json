@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "ar-c1-day16-s01",
+   "en": "لَيْسَ الاِخْتِلَافُ عَيْبًا يُعَالَجُ، وَإِنَّمَا ثَرْوَةٌ تُدَارُ، وَمَنْ لَا يَحْتَمِلُهُ لَا يَحْتَمِلُ الحَقِيقَةَ.",
+   "ar": "Difference is not a fault to be treated but a wealth to be managed, and whoever cannot bear it cannot bear the truth. (ليس ... وإنّما; عيبًا يُعالج, passive relative; تُدار passive; من لا يحتمله)",
+   "bytes": 67821
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "ar-c1-day16-s02",
+   "en": "يُسَامِحُ النَّاسُ أَكْثَرَ مِمَّا يَظُنُّونَ، وَلَكِنَّهُمْ لَا يُسَامِحُونَ مَنْ يَشُكُّ فِي نِيَّتِهِمْ.",
+   "ar": "People forgive more than they think they do, but they do not forgive whoever doubts their intention. (أكثر مما; لكنّ; من يشكّ)",
+   "bytes": 57069
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "ar-c1-day16-s03",
+   "en": "إِذَا حَكَمْتَ عَلَى رَأْيٍ فَاحْكُمْ عَلَيْهِ بَعْدَ أَنْ تَفْهَمَهُ، لَا بَعْدَ أَنْ تَسْمَعَ عَنْهُ.",
+   "ar": "If you judge an opinion, judge it after you understand it, not after you have heard about it. (إذا + past; فاحكمْ = فَـ + imperative; بعد أنْ twice, with لا contrasting the two)",
+   "bytes": 50925
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "ar-c1-day16-s04",
+   "en": "كَثِيرًا مَا يَكُونُ الخِلَافُ فِي اللُّغَةِ لَا فِي المَبْدَأِ، فَيَتَحَوَّلُ نِقَاشٌ صَغِيرٌ إِلَى قَطِيعَتَيْنِ.",
+   "ar": "The disagreement is often in the wording and not in the principle, and a small discussion turns into two camps. (كثيرًا ما; في اللغة لا في المبدأ; فيتحوّل = فَـ of result)",
+   "bytes": 63405
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "ar-c1-day16-s05",
+   "en": "مَنْ أَرَادَ أَنْ يُقْنِعَ غَيْرَهُ فَعَلَيْهِ أَنْ يَبْدَأَ بِمَا يَتَّفِقَانِ عَلَيْهِ، لَا بِمَا يَخْتَلِفَانِ فِيهِ.",
+   "ar": "Whoever wants to convince another must begin with what the two agree on, not with what they differ over. (من أراد; فعليه; ما يتفقان عليه and ما يختلفان فيه, relative ما)",
+   "bytes": 58989
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "ar-c1-day16-s06",
+   "en": "لَوْ كَانَ النَّاسُ يُطَالِبُونَ بِالحَقِّ نَفْسِهِ لَتَقَارَبُوا، وَلَكِنَّهُمْ يُطَالِبُونَ بِأَنْ يَكُونُوا هُمُ الَّذِينَ يَقُولُونَهُ.",
+   "ar": "If people demanded the truth itself they would come closer together, but they demand to be the ones who say it. (لو + كان; الحقِّ نفسِه with the emphatic نفس; لتقاربوا; بأنْ يكونوا هم الذين)",
+   "bytes": 63789
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "ar-c1-day16-s07",
+   "en": "التَّسَامُحُ لَيْسَ أَنْ تَقْبَلَ كُلَّ شَيْءٍ، بَلْ أَنْ تَرْفُضَ بِطَرِيقَةٍ لَا تُغْلِقُ البَابَ.",
+   "ar": "Tolerance is not accepting everything; it is refusing in a way that does not shut the door. (ليس أنْ ... بل أنْ; ترفضَ; طريقةٍ لا تغلق, indefinite with a relative)",
+   "bytes": 58989
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "ar-c1-day16-s08",
+   "en": "يُخْشَى عَلَى المُجْتَمَعِ مِنَ الَّذِي لَا يَرَى فِي نَفْسِهِ خَطَأً أَكْثَرَ مِمَّا يُخْشَى عَلَيْهِ مِنَ الَّذِي يَرَى كُلَّ شَيْءٍ خَطَأً.",
+   "ar": "Society has more to fear from the one who sees no fault in himself than from the one who sees everything as a fault. (يُخشى passive; من الذي ... أكثر مما; يرى في نفسه خطأً)",
+   "bytes": 77229
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "ar-c1-day16-s09",
+   "en": "تُحَلُّ أَكْثَرُ الخِلَافَاتِ بِالجُلُوسِ إِلَى طَاوِلَةٍ وَاحِدَةٍ، لَا بِالكَلَامِ عَنْ بَعْضِنَا فِي الغِيَابِ.",
+   "ar": "Most disagreements are settled by sitting at one table, not by talking about one another in absence. (تُحلّ passive; بالجلوس, masdar; لا بالكلام; عن بعضنا)",
+   "bytes": 56301
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "ar-c1-day16-s10",
+   "en": "الحَقِيقَةُ أَنَّ الاِخْتِلَافَ لَا يَضُرُّ إِذَا بَقِيَ الاِحْتِرَامُ، وَإِنَّمَا يَضُرُّ إِذَا صَارَ كُلُّ فَرِيقٍ يَرَى فِي الآخَرِ عَدُوًّا.",
+   "ar": "The truth is that difference does no harm while respect remains; it harms when each side comes to see the other as an enemy. (الحقيقة أنّ; لا يضرّ إذا; وإنّما يضرّ إذا; صار + predicate; يرى في الآخر عدوًّا)",
+   "bytes": 68781
+  }
+ ]
+}

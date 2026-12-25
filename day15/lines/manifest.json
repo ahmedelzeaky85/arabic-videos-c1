@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "ar-c1-day15-s01",
+   "en": "لَا يُقَاسُ الإِنْسَانُ بِمَا يَمْلِكُ، وَلَكِنَّ النَّاسَ يَقِيسُونَهُ بِذَلِكَ لِأَنَّهُ أَسْهَلُ مِقْيَاسٍ.",
+   "ar": "A person is not measured by what he owns, but people measure him that way because it is the easiest measure. (لا يُقاس بـ; لكنّ; لأنه أسهلُ مقياسٍ)",
+   "bytes": 63789
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "ar-c1-day15-s02",
+   "en": "المَالُ لَيْسَ نَجِسًا وَلَا مُقَدَّسًا، وَإِنَّمَا هُوَ أَدَاةٌ تُظْهِرُ مَا فِي صَاحِبِهَا.",
+   "ar": "Money is neither unclean nor sacred; it is a tool that shows what is in its owner. (ليس ... ولا = neither ... nor; وإنّما; ما في صاحبها)",
+   "bytes": 56301
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "ar-c1-day15-s03",
+   "en": "إِذَا اِشْتَرَى الإِنْسَانُ مَا لَا يَحْتَاجُهُ فَإِنَّهُ يَبِيعُ غَدَهُ لِيَدْفَعَ ثَمَنَهُ اليَوْمَ.",
+   "ar": "If a person buys what he does not need, he is selling his tomorrow to pay for it today. (إذا + past; ما لا يحتاجه; لِيدفعَ marks purpose)",
+   "bytes": 52269
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "ar-c1-day15-s04",
+   "en": "كَثِيرًا مَا يَظُنُّ الفَقِيرُ أَنَّ المَالَ يَحُلُّ كُلَّ شَيْءٍ، وَيَظُنُّ الغَنِيُّ أَنَّهُ لَا يَحُلُّ شَيْئًا، وَكِلَاهُمَا مُخْطِئٌ.",
+   "ar": "The poor often think money solves everything and the rich think it solves nothing, and both are wrong. (كثيرًا ما; أنّ + clause; كلاهما = both; مُخطئٌ as predicate)",
+   "bytes": 72045
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "ar-c1-day15-s05",
+   "en": "تُشْتَرَى الأَشْيَاءُ بِالمَالِ، وَتُشْتَرَى الثِّقَةُ بِالوَقْتِ، وَالثَّانِي أَغْلَى وَأَصْعَبُ.",
+   "ar": "Things are bought with money and trust is bought with time, and the second is dearer and harder. (تُشترى passive twice; بالـ = with; الثاني = the second; the two elatives أغلى and أصعب)",
+   "bytes": 58989
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "ar-c1-day15-s06",
+   "en": "مَنْ أَنْفَقَ كُلَّ مَا يَجِدُهُ لَمْ يَبْقَ لَهُ مَا يَحْمِيهِ إِذَا مَرِضَ، وَهَذَا لَيْسَ كَرَمًا بَلْ تَهَوُّرٌ.",
+   "ar": "Whoever spends everything he finds has nothing left to protect him if he falls ill, and that is not generosity but recklessness. (من أنفق; لم يبقَ له ما يحميه; ليس كرمًا بل تهوّرٌ)",
+   "bytes": 59949
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "ar-c1-day15-s07",
+   "en": "لَوْ عَرَفَ النَّاسُ قِيمَةَ مَا يَمْلِكُونَ لَمَا بَاعُوا رَاحَتَهُمْ بِأَجْرٍ زَهِيدٍ.",
+   "ar": "If people knew the value of what they own they would not sell their peace of mind for a paltry wage. (لو + past, لما; قيمةَ ما يملكون; بأجرٍ زهيدٍ)",
+   "bytes": 52269
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "ar-c1-day15-s08",
+   "en": "يَعْمَلُ كَثِيرُونَ سَنَوَاتٍ لِيَشْتَرُوا بَيْتًا، ثُمَّ يَكْتَشِفُونَ أَنَّهُمْ لَمْ يَسْكُنُوهُ إِلَّا قَلِيلًا.",
+   "ar": "Many work for years to buy a house, then discover they hardly lived in it. (لِيَشتروا marks purpose; ثمّ; لم يسكنوه إلا قليلًا)",
+   "bytes": 56301
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "ar-c1-day15-s09",
+   "en": "لَا عَيْبَ فِي الفَقْرِ، وَالعَيْبُ فِي أَنْ تَبِيعَ مَبْدَأَكَ بِثَمَنٍ تَعْلَمُ أَنَّهُ رَخِيصٌ.",
+   "ar": "There is no shame in poverty; the shame is in selling your principle for a price you know is cheap. (لا عيبَ في is the لا of genus negation; العيبُ في أنْ; تعلم أنّه رخيصٌ)",
+   "bytes": 58989
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "ar-c1-day15-s10",
+   "en": "الخُلَاصَةُ أَنَّ المَالَ خَادِمٌ جَيِّدٌ وَسَيِّدٌ سَيِّئٌ، وَالفَرْقُ بَيْنَ الحَالَيْنِ فِي يَدِ صَاحِبِهِ.",
+   "ar": "The conclusion is that money is a good servant and a bad master, and the difference between the two lies in its owner's hand. (الخلاصة أنّ; خادمٌ جيّدٌ وسيّدٌ سيّئٌ as paired predicates; الفرقُ بين ... في يدِ)",
+   "bytes": 65709
+  }
+ ]
+}
