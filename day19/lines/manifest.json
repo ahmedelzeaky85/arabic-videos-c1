@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ar-c1-day19-s01",
+   "en": "لَيْسَ الشَّبَابُ سِنًّا فَقَطْ، بَلْ قُدْرَةٌ عَلَى أَنْ تَبْدَأَ مِنْ جَدِيدٍ بَعْدَ كُلِّ خَسَارَةٍ.",
+   "ar": "Youth is not only an age; it is the ability to begin again after every loss. (ليس ... فقط بل; قدرةٌ على أنْ; بعد كلّ خسارةٍ)",
+   "bytes": 57069
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ar-c1-day19-s02",
+   "en": "يَخَافُ الشَّبَابُ مِنَ الفَشَلِ، وَيَخَافُ الشُّيُوخُ مِنَ الوَقْتِ، وَالخَوْفَانِ يَمْنَعَانِ كِلَيْهِمَا مِنَ العَمَلِ.",
+   "ar": "The young fear failure and the old fear time, and both fears keep the two of them from working. (يخاف من; الخوفان as dual subject; كليهما = both of them)",
+   "bytes": 67245
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ar-c1-day19-s03",
+   "en": "إِذَا لَمْ يُخْطِئِ الشَّابُّ فَإِنَّهُ لَمْ يُجَرِّبْ، وَمَنْ لَمْ يُجَرِّبْ لَنْ يَعْرِفَ حُدُودَ نَفْسِهِ.",
+   "ar": "If a young man has never erred he has never tried, and whoever has not tried will never know his own limits. (إذا لم يخطئِ, with the kasra for the meeting of two consonants; فإنّه; لن يعرفَ)",
+   "bytes": 57069
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ar-c1-day19-s04",
+   "en": "كَثِيرًا مَا يَنْصَحُ الشُّيُوخُ بِمَا لَمْ يَعْمَلُوهُ، وَيَنْسَوْنَ أَنَّ النَّصِيحَةَ تُقْبَلُ إِذَا كَانَ صَاحِبُهَا قَدْ جَرَّبَهَا.",
+   "ar": "The old often advise what they never did, forgetting that advice is accepted when its giver has tried it. (كثيرًا ما; بما لم يعملوه; تُقبل passive; إذا كان; قد جرّبها)",
+   "bytes": 70125
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ar-c1-day19-s05",
+   "en": "يَحْتَاجُ الشَّابُّ إِلَى مَنْ يَثِقُ بِهِ أَكْثَرَ مِمَّا يَحْتَاجُ إِلَى مَنْ يُعَلِّمُهُ، وَالثِّقَةُ لَا تُدَرَّسُ.",
+   "ar": "A young person needs someone to trust more than someone to teach him, and trust is not taught. (إلى من يثق به; أكثر مما; إلى من يعلّمه; لا تُدرَّس passive)",
+   "bytes": 64749
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ar-c1-day19-s06",
+   "en": "لَوْ أَنْصَتَ الشُّيُوخُ إِلَى الشَّبَابِ بِنِصْفِ مَا يُنْصِتُ الشَّبَابُ إِلَيْهِمْ لَتَغَيَّرَ كَثِيرٌ فِي البَيْتِ.",
+   "ar": "If the old listened to the young with half the attention the young listen to them, much in the house would change. (لو + past with لَـ; بنصف ما; لَتَغيّر)",
+   "bytes": 62445
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ar-c1-day19-s07",
+   "en": "الشَّيْخُوخَةُ لَيْسَتْ مَرَضًا، وَإِنَّمَا مَرْحَلَةٌ يَحْمِلُ فِيهَا الإِنْسَانُ مَا جَمَعَهُ طُولَ عُمْرِهِ.",
+   "ar": "Old age is not an illness; it is a stage in which a person carries what he gathered over a lifetime. (ليست ... وإنّما; يحمل فيها; ما جمعه; طولَ عمره as maf'ul fih)",
+   "bytes": 63021
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ar-c1-day19-s08",
+   "en": "مَنْ ظَنَّ أَنَّ الشَّبَابَ وَحْدَهُ يَكْفِي لِلنَّجَاحِ فَلْيَنْظُرْ إِلَى كَثِيرٍ مِنَ الشُّبَّانِ يَخْسَرُونَ بِسَبَبِ قِلَّةِ الصَّبْرِ.",
+   "ar": "Whoever thinks youth alone is enough for success should look at how many young people lose because of too little patience. (من ظنّ أنّ; وحده; فَلْينظرْ = lām al-amr; بسبب قلة الصبر)",
+   "bytes": 69549
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ar-c1-day19-s09",
+   "en": "تُقَاسُ الشَّيْخُوخَةُ بِمَا يَزَالُ صَاحِبُهَا قَادِرًا عَلَى تَعَلُّمِهِ، لَا بِمَا يَعْرِفُهُ مُنْذُ ثَلَاثِينَ سَنَةً.",
+   "ar": "Old age is measured by what its owner can still learn, not by what he has known for thirty years. (تُقاس بـ; بما يزال ... قادرًا, kāna and its sister with a predicate; لا بما يعرفه; منذ)",
+   "bytes": 56109
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ar-c1-day19-s10",
+   "en": "الخُلَاصَةُ أَنَّ العُمْرَ لَا يُقَاسُ بِعَدَدِ السَّنَوَاتِ، وَإِنَّمَا بِعَدَدِ المَرَّاتِ الَّتِي بَدَأَ فِيهَا الإِنْسَانُ مِنْ جَدِيدٍ.",
+   "ar": "The conclusion is that a life is not measured by the number of years but by the number of times a person began again. (الخلاصة أنّ; لا يُقاس بـ; وإنّما; المرّاتِ التي بدأ فيها)",
+   "bytes": 69165
+  }
+ ]
+}
