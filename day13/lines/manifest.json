@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ar-c1-day13-s01",
+   "en": "لَيْسَ الكَذِبُ أَنْ تَقُولَ مَا لَمْ يَحْدُثْ فَقَطْ، بَلْ أَنْ تَخْتَارَ مِنَ الحَقَائِقِ مَا يُضَلِّلُ.",
+   "ar": "Lying is not only saying what did not happen; it is choosing from the facts those that mislead. (ليس ... فقط بل; أنْ تقولَ is a verbal noun as predicate; ما لم يحدث; من الحقائق ما يضلّل)",
+   "bytes": 59181
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ar-c1-day13-s02",
+   "en": "يَكْذِبُ الإِنْسَانُ كَثِيرًا لَا لِيَخْدَعَ الآخَرِينَ، وَإِنَّمَا لِيَحْمِيَ صُورَةً يَخَافُ أَنْ تَسْقُطَ.",
+   "ar": "A person often lies not to deceive others but to protect an image he fears will fall. (لا لِـ ... وإنّما لِـ; صورةً يخاف أنْ تسقطَ)",
+   "bytes": 64941
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ar-c1-day13-s03",
+   "en": "الحَقِيقَةُ لَا تَحْتَاجُ إِلَى مُبَالَغَةٍ، وَالكَذِبُ لَا يَعِيشُ إِلَّا بِهَا.",
+   "ar": "The truth needs no exaggeration, and a lie lives on nothing else. (لا تحتاج إلى; لا يعيش إلا بها)",
+   "bytes": 49005
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ar-c1-day13-s04",
+   "en": "إِذَا كَذَبَ رَجُلٌ مَرَّةً وَاحِدَةً فَإِنَّ النَّاسَ يَشُكُّونَ فِيهِ حَتَّى حِينَ يَصْدُقُ.",
+   "ar": "If a man lies once, people doubt him even when he tells the truth. (إذا + past; فإنّ; حتى حين = even when)",
+   "bytes": 51309
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ar-c1-day13-s05",
+   "en": "كَثِيرًا مَا نُسَمِّي الصَّمْتَ كَذِبًا، وَنَحْنُ نَعْلَمُ أَنَّهُ أَحْيَانًا أَصْدَقُ مِنَ الكَلَامِ.",
+   "ar": "We often call silence a lie while knowing that it is sometimes truer than speech. (كثيرًا ما; نسمّي ... كذبًا takes two objects; ونحن نعلم is a hāl clause; أصدق من)",
+   "bytes": 62061
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ar-c1-day13-s06",
+   "en": "مَنْ بَنَى حَيَاتَهُ عَلَى كَذِبٍ وَاحِدٍ كَبِيرٍ اِحْتَاجَ إِلَى أَلْفِ كَذِبٍ صَغِيرٍ لِيَحْمِيَهُ.",
+   "ar": "Whoever builds his life on one great lie needs a thousand small ones to protect it. (من بنى; احتاج إلى; لِيحميَه marks purpose with a pronoun object)",
+   "bytes": 65325
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ar-c1-day13-s07",
+   "en": "لَوْ عَرَفَ النَّاسُ كَمْ يَكْذِبُونَ فِي اليَوْمِ لَتَعَجَّبُوا، وَلَكِنَّ أَكْثَرَ الكَذِبِ يَقُولُهُ الإِنْسَانُ لِنَفْسِهِ.",
+   "ar": "If people knew how much they lie in a day they would be astonished; but most lies a person tells himself. (لو + past with لَـ + past; كَمْ الخبرية = how much; لكنّ; لنفسه)",
+   "bytes": 67245
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ar-c1-day13-s08",
+   "en": "يُعَاقَبُ الكَاذِبُ لَا لِأَنَّهُ قَالَ بَاطِلًا، وَإِنَّمَا لِأَنَّهُ أَفْسَدَ الثِّقَةَ الَّتِي يَقُومُ عَلَيْهَا الكَلَامُ.",
+   "ar": "The liar is punished not for saying something false but for ruining the trust on which speech rests. (يُعاقب passive; لا لأنّ ... وإنّما لأنّ; التي يقوم عليها)",
+   "bytes": 68589
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ar-c1-day13-s09",
+   "en": "الصِّدْقُ لَيْسَ أَنْ تَقُولَ كُلَّ مَا تَعْرِفُ، وَإِنَّمَا أَنْ لَا تَقُولَ مَا تَعْلَمُ أَنَّهُ غَيْرُ صَحِيحٍ.",
+   "ar": "Truthfulness is not saying everything you know; it is not saying what you know to be untrue. (ليس أنْ ... وإنّما أنْ; لا تقولَ; ما تعلم أنّه غير صحيح)",
+   "bytes": 64365
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ar-c1-day13-s10",
+   "en": "الخُلَاصَةُ أَنَّ الكَذِبَ يُرِيحُ سَاعَةً وَيُتْعِبُ سَنَةً، وَالصِّدْقَ يُتْعِبُ سَاعَةً وَيُرِيحُ سَنَةً.",
+   "ar": "The conclusion is that a lie comforts for an hour and tires for a year, while truth tires for an hour and comforts for a year. (الخلاصة أنّ; يُريح and يُتعب set against each other; ساعةً and سنةً as measures of time)",
+   "bytes": 60525
+  }
+ ]
+}
