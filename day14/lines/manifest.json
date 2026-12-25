@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "ar-c1-day14-s01",
+   "en": "تَغَيَّرَتِ العَائِلَةُ أَكْثَرَ فِي خَمْسِينَ سَنَةً مِمَّا تَغَيَّرَتْ فِي قُرُونٍ، وَلَمْ يَتَغَيَّرْ كُلُّ شَيْءٍ إِلَى الأَفْضَلِ.",
+   "ar": "The family changed more in fifty years than in centuries, and not everything changed for the better. (أكثر مما; لم يتغيّر ... إلى الأفضل)",
+   "bytes": 67629
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "ar-c1-day14-s02",
+   "en": "لَيْسَ غِيَابُ الأَبِ عَنِ البَيْتِ فَقَطْ هُوَ المُشْكِلَةَ، بَلْ غِيَابُهُ وَهُوَ جَالِسٌ فِي غُرْفَتِهِ.",
+   "ar": "The problem is not only the father's absence from the house, but his absence while he sits in his room. (ليس ... فقط; بل; وهو جالس is a hāl clause)",
+   "bytes": 54381
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "ar-c1-day14-s03",
+   "en": "يَرْبِي كَثِيرٌ مِنَ الآبَاءِ أَبْنَاءَهُمْ كَمَا رُبُّوا، ثُمَّ يَتَعَجَّبُونَ أَنَّهُمْ لَا يُشْبِهُونَهُمْ.",
+   "ar": "Many fathers raise their sons the way they were raised, then wonder that they are not like them. (كما رُبُّوا, passive; يتعجّبون أنّ; لا يشبهونهم)",
+   "bytes": 61869
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "ar-c1-day14-s04",
+   "en": "إِذَا أَرَادَ الأَبَوَانِ أَنْ يَفْهَمَا وَلَدَهُمَا فَعَلَيْهِمَا أَنْ يَسْمَعَاهُ قَبْلَ أَنْ يُحَاكِمَاهُ.",
+   "ar": "If the parents want to understand their child, they must hear him before they judge him. (إذا + past; فعليهما; يسمعاه and يحاكماه carry the doubled object pronoun)",
+   "bytes": 50925
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "ar-c1-day14-s05",
+   "en": "تُعَدُّ الطَّاعَةُ العَمْيَاءُ فِي بَعْضِ البُيُوتِ فَضِيلَةً، وَهِيَ فِي الحَقِيقَةِ تَدْرِيبٌ عَلَى عَدَمِ التَّفْكِيرِ.",
+   "ar": "Blind obedience counts as a virtue in some homes, and it is in fact training in not thinking. (تُعدّ passive; وهي في الحقيقة hāl clause; تدريبٌ على)",
+   "bytes": 60141
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "ar-c1-day14-s06",
+   "en": "مَنْ كَبُرَ فِي بَيْتٍ لَا يُسْمَعُ فِيهِ أَحَدٌ يَجِدُ صُعُوبَةً فِي أَنْ يَقُولَ رَأْيَهُ بَعْدَ ذَلِكَ.",
+   "ar": "Whoever grows up in a house where no one is heard finds it hard to state his view afterwards. (من كبر; بيتٍ لا يُسمع فيه أحد, passive relative; صعوبةً في أنْ يقولَ)",
+   "bytes": 62061
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "ar-c1-day14-s07",
+   "en": "لَوْ بَقِيَتِ العَائِلَةُ عَلَى شَكْلِهَا القَدِيمِ لَاخْتَنَقَ الأَبْنَاءُ، وَلَوْ تَحَلَّلَتْ كُلِّيًّا لَضَاعَ الأَمْنُ.",
+   "ar": "Had the family stayed in its old form the children would have suffocated, and had it dissolved entirely safety would be lost. (لو + past twice with لَـ + past; على شكلها; كلِّيًّا = entirely, maf'ul mutlaq)",
+   "bytes": 61869
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "ar-c1-day14-s08",
+   "en": "الأُمُّ الَّتِي تَعْمَلُ طُولَ النَّهَارِ خَارِجَ البَيْتِ تَحْمِلُ عَمَلَيْنِ وَتُحَاسَبُ عَلَى وَاحِدٍ.",
+   "ar": "The mother who works all day outside the house carries two jobs and is held to account for one. (التي relative; طولَ النهار = all day, maf'ul fih; تُحاسَب passive)",
+   "bytes": 58221
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "ar-c1-day14-s09",
+   "en": "كَثِيرًا مَا نَقِيسُ العَائِلَةَ بِعَدَدِ أَفْرَادِهَا، وَنَنْسَى أَنَّ مِقْيَاسَهَا الحَقِيقِيَّ هُوَ مِقْدَارُ مَا يَسْمَعُ فِيهَا بَعْضُهَا بَعْضًا.",
+   "ar": "We often measure the family by the number of its members, forgetting that its real measure is how much its members hear one another. (كثيرًا ما; ننسى أنّ; مقدارُ ما يسمع; بعضها بعضًا = one another)",
+   "bytes": 73965
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "ar-c1-day14-s10",
+   "en": "الحَقِيقَةُ أَنَّ العَائِلَةَ لَيْسَتْ مَكَانًا نَعُودُ إِلَيْهِ، وَإِنَّمَا عَلَاقَةٌ نَبْنِيهَا كُلَّ يَوْمٍ.",
+   "ar": "The truth is that the family is not a place we return to but a relationship we build every day. (الحقيقة أنّ; ليست مكانًا ... وإنّما علاقةٌ; نعود إليه and نبنيها are relative clauses)",
+   "bytes": 60141
+  }
+ ]
+}
