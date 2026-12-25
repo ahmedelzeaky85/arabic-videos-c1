@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "ar-c1-day28-s01",
+   "en": "لَيْسَتِ التَّرْجَمَةُ نَقْلَ كَلِمَاتٍ، وَإِنَّمَا نَقْلُ مَعْنًى يَتَغَيَّرُ شَكْلُهُ حِينَ يَعْبُرُ اللُّغَةَ.",
+   "ar": "Translation is not the moving of words but of a meaning whose shape changes as it crosses the language. (ليست ... وإنّما; نقلُ معنى; يتغيّر شكلُه; حين يعبرُ)",
+   "bytes": 56685
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "ar-c1-day28-s02",
+   "en": "إِذَا تَرْجَمْتَ حَرْفًا بِحَرْفٍ فَقَدْ تَخْسَرُ المَعْنَى، وَإِذَا تَرْجَمْتَ المَعْنَى فَقَدْ تَخْسَرُ نَبْرَةَ الكَاتِبِ.",
+   "ar": "If you translate word for word you may lose the meaning, and if you translate the meaning you may lose the writer's tone. (إذا + past twice; حرفًا بحرفٍ; نبرةَ الكاتبِ)",
+   "bytes": 63021
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "ar-c1-day28-s03",
+   "en": "كَثِيرًا مَا يَكُونُ أَصْعَبُ مَا فِي التَّرْجَمَةِ كَلِمَةً صَغِيرَةً لَا تَعْنِي شَيْئًا وَحْدَهَا.",
+   "ar": "The hardest thing in translation is often a small word that means nothing on its own. (كثيرًا ما; أصعبُ ما; كلمةً صغيرةً; لا تعني شيئًا وحدَها)",
+   "bytes": 52269
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "ar-c1-day28-s04",
+   "en": "مَنْ تَرْجَمَ بِلَا أَنْ يَعْرِفَ ثَقَافَةَ النَّصِّ يَقْرَأُ الكَلِمَاتِ وَلَا يَقْرَأُ مَا وَرَاءَهَا.",
+   "ar": "Whoever translates without knowing the culture of the text reads the words and not what lies behind them. (من ترجم; بلا أنْ يعرفَ; ثقافةَ النصّ; ما وراءها)",
+   "bytes": 55725
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "ar-c1-day28-s05",
+   "en": "لَوْ كَانَتِ التَّرْجَمَةُ عَمَلَ قَامُوسٍ لَاسْتَغْنَى عَنْهَا النَّاسُ بِالآلَاتِ، وَلَكِنَّهَا عَمَلُ فَهْمٍ.",
+   "ar": "If translation were dictionary work, machines would have made people dispense with it; but it is work of understanding. (لو + كان; لَـ + past; لاستغنى عنها; لكنّها)",
+   "bytes": 58605
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "ar-c1-day28-s06",
+   "en": "تُخْتَارُ الكَلِمَةُ فِي التَّرْجَمَةِ بِمِقْدَارِ مَا تُشْبِهُ أَثَرَهَا فِي القَارِئِ، لَا بِمِقْدَارِ مَا تُشْبِهُ القَامُوسَ.",
+   "ar": "The word is chosen by how closely it resembles its effect on the reader, not by how closely it matches the dictionary. (تُختار passive; بمقدارِ ما; أثرَها; لا بمقدارِ)",
+   "bytes": 54765
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "ar-c1-day28-s07",
+   "en": "يُقَالُ إِنَّ التَّرْجَمَةَ خِيَانَةٌ، وَهَذَا صَحِيحٌ فَقَطْ عِنْدَمَا يَنْقُلُ المُتَرْجِمُ كَلِمَاتٍ وَلَا يَنْقُلُ إِنْسَانًا.",
+   "ar": "It is said that translation is betrayal, and that is true only when the translator carries words and does not carry a person. (يُقال إنّ; صحيحٌ فقط عندما; ينقلُ ... ولا ينقلُ)",
+   "bytes": 67821
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "ar-c1-day28-s08",
+   "en": "مَا أَصْعَبَ أَنْ تُضْحِكَ قَارِئًا بِلُغَةٍ أُخْرَى، وَمَا أَسْهَلَ أَنْ تَشْرَحَ نُكْتَةً حَتَّى تَمُوتَ.",
+   "ar": "How hard it is to make a reader laugh in another language, and how easy to explain a joke until it dies. (ما أصعبَ and ما أسهلَ, the exclamatory ما; حتى + subjunctive = until)",
+   "bytes": 56685
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "ar-c1-day28-s09",
+   "en": "تُفْتَحُ بِنَقْلِ الأَدَبِ أَبْوَابٌ لَا تَفْتَحُهَا التِّجَارَةُ، لِأَنَّ الأَدَبَ يُدْخِلُ القَارِئَ بَيْتَ الكَاتِبِ.",
+   "ar": "By carrying literature across, doors are opened that trade never opens, because literature brings the reader into the writer's house. (تُفتح passive; بنقلِ, masdar fronted; لا تفتحها التجارة; لأنّ)",
+   "bytes": 66669
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "ar-c1-day28-s10",
+   "en": "الخُلَاصَةُ أَنَّ المُتَرْجِمَ الجَيِّدَ يَكْتُبُ النَّصَّ مَرَّةً أُخْرَى بِلُغَةٍ أُخْرَى، وَلَا يَنْسَخُهُ.",
+   "ar": "The conclusion is that a good translator writes the text once again in another language; he does not copy it. (الخلاصة أنّ; يكتب ... مرةً أخرى; لا ينسخه)",
+   "bytes": 71469
+  }
+ ]
+}
