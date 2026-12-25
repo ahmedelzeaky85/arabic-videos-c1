@@ -1,0 +1,88 @@
+{
+ "level": "c1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ar-c1-day25-s01",
+   "en": "مَنْ قَالَ إِنَّ الغَايَةَ تُبَرِّرُ الوَسِيلَةَ لَمْ يَنْظُرْ إِلَى مَا تَفْعَلُهُ الوَسِيلَةُ فِي صَاحِبِهَا.",
+   "ar": "Whoever says the end justifies the means has not looked at what the means does to the one who uses it. (من قال إنّ; لم ينظرْ إلى; ما تفعله الوسيلةُ)",
+   "bytes": 57261
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ar-c1-day25-s02",
+   "en": "إِذَا اِسْتَخْدَمْتَ كَذِبًا لِتَصِلَ إِلَى حَقٍّ فَإِنَّكَ تَصِلُ إِلَى مَكَانٍ لَا يَثِقُ فِيهِ أَحَدٌ بِأَحَدٍ.",
+   "ar": "If you use a lie to reach a truth you arrive at a place where no one trusts anyone. (إذا + past; لِتَصلَ, purpose; فإنّك; مكانٍ لا يثق فيه أحدٌ بأحدٍ)",
+   "bytes": 59949
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ar-c1-day25-s03",
+   "en": "كَثِيرًا مَا تَتَغَيَّرُ الغَايَةُ وَالنَّاسُ يَسِيرُونَ، فَيَجِدُونَ أَنْفُسَهُمْ فِي مَكَانٍ لَمْ يُرِيدُوهُ.",
+   "ar": "The goal often changes while people are walking, and they find themselves in a place they never wanted. (كثيرًا ما; والناسُ يسيرون, wāw of circumstance; فيجدون; مكانٍ لم يريدوه)",
+   "bytes": 65325
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ar-c1-day25-s04",
+   "en": "لَا تُقَاسُ الأَعْمَالُ بِالنَّتَائِجِ وَحْدَهَا، وَإِنَّمَا بِمَا تَرَكَتْهُ مِنْ أَثَرٍ فِي النُّفُوسِ.",
+   "ar": "Deeds are not measured by results alone but by the trace they leave in people. (لا تُقاس; وحدَها; وإنّما; بما تركتْه)",
+   "bytes": 59181
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ar-c1-day25-s05",
+   "en": "مَنْ بَرَّرَ لِنَفْسِهِ وَسِيلَةً قَذِرَةً مَرَّةً وَاحِدَةً وَجَدَ لَهَا بَعْدَ ذَلِكَ أَلْفَ تَبْرِيرٍ.",
+   "ar": "Whoever justifies a dirty means to himself once will find a thousand justifications for it afterwards. (من برّر لنفسه; مرّةً واحدةً; ألفَ تبريرٍ)",
+   "bytes": 69549
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ar-c1-day25-s06",
+   "en": "لَوْ كَانَ النَّجَاحُ يُبَرِّرُ كُلَّ شَيْءٍ لَاخْتَفَى الفَرْقُ بَيْنَ النَّاجِحِ وَالنَّاجِحِ بِالغِشِّ.",
+   "ar": "If success justified everything, the difference between the successful man and the one who succeeds by cheating would vanish. (لو + كان; لَـ + past; الفرقُ بين ...; الناجحِ بالغشّ)",
+   "bytes": 53805
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ar-c1-day25-s07",
+   "en": "تُعَدُّ الطَّرِيقَةُ جُزْءًا مِنَ النَّتِيجَةِ، لِأَنَّهَا تَصْنَعُ الإِنْسَانَ الَّذِي يَصِلُ إِلَيْهَا.",
+   "ar": "The method counts as part of the result, because it makes the person who arrives at it. (تُعدّ passive; جزءًا من; لأنّها; الإنسانَ الذي يصل)",
+   "bytes": 48045
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ar-c1-day25-s08",
+   "en": "يَقُولُ النَّاسُ إِنَّ الوَقْتَ يُصْلِحُ كُلَّ شَيْءٍ، وَهَذَا خَطَأٌ لِأَنَّ الوَقْتَ لَا يُصْلِحُ مَا بُنِيَ عَلَى بَاطِلٍ.",
+   "ar": "People say time fixes everything, and that is wrong because time does not fix what was built on falsehood. (إنّ + clause; خطأٌ لأنّ; ما بُني, passive relative)",
+   "bytes": 61869
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ar-c1-day25-s09",
+   "en": "لَا يَعْرِفُ الإِنْسَانُ غَايَتَهُ الحَقِيقِيَّةَ إِلَّا بَعْدَ أَنْ يَخْسَرَ شَيْئًا كَانَ يَظُنُّهُ غَايَةً.",
+   "ar": "A person knows his real goal only after losing something he had thought to be the goal. (لا ... إلا بعد أنْ; شيئًا كان يظنّه غايةً)",
+   "bytes": 59565
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ar-c1-day25-s10",
+   "en": "الحَقِيقَةُ أَنَّ الطَّرِيقَ هُوَ الَّذِي يُعَلِّمُنَا، وَأَنَّ الوُصُولَ لَيْسَ إِلَّا نَتِيجَةً صَغِيرَةً لَهُ.",
+   "ar": "The truth is that the road is what teaches us, and that arrival is nothing but a small result of it. (الحقيقة أنّ ... وأنّ; الذي يعلّمنا; ليس إلا نتيجةً صغيرةً)",
+   "bytes": 65709
+  }
+ ]
+}
